@@ -1,0 +1,57 @@
+# Vaultline
+
+**Payment processing infrastructure for modern businesses.**
+
+A fintech API handling charge, refund, and webhook lifecycle for merchants.
+Built with FastAPI, PostgreSQL, and Redis.
+
+## Stack
+
+| Layer | Tech |
+|---|---|
+| API | FastAPI 0.111 |
+| Database | PostgreSQL + SQLAlchemy |
+| Auth | JWT (HS256) + API keys |
+| Events | Redis Streams |
+| Gateway | Stripe / Adyen |
+
+## Quick Start
+
+```bash
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+API docs available at `http://localhost:8000/docs`
+
+## Project Structure
+
+```
+vaultline/
+├── main.py                      # FastAPI app entry point
+├── src/
+│   ├── payments/
+│   │   └── processor.py         # Core payment engine (HIGH CHURN)
+│   ├── auth/
+│   │   └── tokens.py            # JWT + API key management
+│   ├── core/
+│   │   ├── database.py          # SQLAlchemy sessions
+│   │   └── events.py            # Internal event bus
+│   ├── utils/
+│   │   ├── retry.py             # Exponential backoff
+│   │   └── currency.py          # Multi-currency support
+│   └── notifications/
+│       └── webhook.py           # Webhook delivery (HIGH CHURN)
+├── tests/
+│   └── unit/
+│       └── test_processor.py    # Payment processor tests (34% coverage)
+└── migrations/                  # Alembic migrations
+```
+
+## Known Issues
+
+- `VAULT-1043`: Race condition in concurrent refunds — needs distributed lock
+- `VAULT-998`: Webhook signature mismatch on redirect endpoints  
+- `VAULT-901`: Webhook delivery is synchronous — blocks request thread
+- `VAULT-887`: JWT revocation not implemented
+- `VAULT-892`: Fee config should move to config service
