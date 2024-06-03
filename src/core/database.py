@@ -1,0 +1,44 @@
+"""
+Vaultline Database Layer
+SQLAlchemy session management and connection pooling.
+
+Owner: platform-team  
+Churn: LOW — stable foundation, rarely modified
+"""
+
+from contextlib import contextmanager
+from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker, DeclarativeBase
+
+DATABASE_URL = "postgresql://vaultline:password@localhost:5432/vaultline_db"
+
+engine = create_engine(
+    DATABASE_URL,
+    pool_size=10,
+    max_overflow=20,
+    pool_pre_ping=True,  # handles stale connections
+    echo=False,
+)
+
+SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+
+
+class Base(DeclarativeBase):
+    pass
+
+
+@contextmanager
+def get_db_session():
+    """
+    Context manager for database sessions.
+    Automatically commits on success, rolls back on exception.
+    """
+    session = SessionLocal()
+    try:
+        yield session
+        session.commit()
+    except Exception:
+        session.rollback()
+        raise
+    finally:
+        session.close()
