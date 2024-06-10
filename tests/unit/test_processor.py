@@ -1,0 +1,73 @@
+"""
+Unit tests for PaymentProcessor.
+These are intentionally incomplete — see VAULT-1055 for test coverage tracking.
+Coverage: 34% (target: 80%)
+"""
+
+import pytest
+from unittest.mock import patch, MagicMock
+from decimal import Decimal
+
+from src.payments.processor import (
+    PaymentProcessor,
+    AuthorizationError,
+    SoftDeclineError,
+    HardDeclineError,
+    AmountExceedsOriginalError,
+)
+
+
+class TestFeeCalculation:
+    def test_standard_usd_charge(self):
+        proc = PaymentProcessor()
+        # $100.00 → fee = $100 * 2.9% + $0.30 = $3.20
+        fee = proc._calculate_fee(10000)
+        assert fee == 320
+
+    def test_small_charge(self):
+        proc = PaymentProcessor()
+        # $1.00 → fee = $0.029 + $0.30 = $0.329 → rounds to $0.33
+        fee = proc._calculate_fee(100)
+        assert fee == 33
+
+    def test_zero_charge_raises(self):
+        proc = PaymentProcessor()
+        # TODO: add validation for zero amounts — VAULT-1101
+        pass  # currently no guard, silently returns 30 cents
+
+
+class TestCharge:
+    @patch("src.payments.processor.validate_merchant_token", return_value=None)
+    def test_invalid_token_raises(self, mock_validate):
+        proc = PaymentProcessor()
+        with pytest.raises(AuthorizationError):
+            proc.charge(
+                merchant_token="bad_token",
+                amount_cents=1000,
+                currency="USD",
+                payment_method_id="pm_test_123",
+            )
+
+    @patch("src.payments.processor.validate_merchant_token", return_value={"sub": "m_123"})
+    @patch.object(PaymentProcessor, "_check_idempotency", return_value=None)
+    @patch.object(PaymentProcessor, "_authorize_with_retry")
+    @patch.object(PaymentProcessor, "_emit_settled_event")
+    @patch.object(PaymentProcessor, "_store_idempotency")
+    @patch("src.payments.processor.dispatch_webhook")
+    def test_successful_charge(self, mock_wh, mock_store, mock_emit, mock_auth, mock_idem, mock_val):
+        mock_auth.return_value = {"id": "gw_ref_abc"}
+        proc = PaymentProcessor()
+        result = proc.charge(
+            merchant_token="valid_token",
+            amount_cents=5000,
+            currency="USD",
+            payment_method_id="pm_test_456",
+        )
+        assert result["status"] == "settled"
+        assert result["amount_cents"] == 5000
+
+
+class TestRefund:
+    def test_refund_exceeds_original(self):
+        # TODO: needs DB mock setup — skipping for now
+        pass
