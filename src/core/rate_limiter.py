@@ -1,0 +1,67 @@
+"""
+Vaultline Rate Limiter
+Redis-backed sliding window rate limiting for API endpoints.
+
+Owner: platform-team
+Churn: MEDIUM
+"""
+
+import time
+import logging
+from typing import Optional
+from functools import wraps
+
+logger = logging.getLogger(__name__)
+
+# Limits per plan
+RATE_LIMITS = {
+    "free":       {"requests": 100,   "window_s": 60},
+    "starter":    {"requests": 1000,  "window_s": 60},
+    "growth":     {"requests": 10000, "window_s": 60},
+    "enterprise": {"requests": 100000,"window_s": 60},
+}
+
+class RateLimiter:
+    """
+    Sliding window rate limiter backed by Redis.
+    Falls back to in-memory if Redis unavailable (dev only).
+    """
+    def __init__(self, redis_client=None):
+        self._redis = redis_client
+        self._memory: dict = {}  # fallback store
+
+    def is_allowed(self, merchant_id: str, plan: str = "starter") -> tuple[bool, dict]:
+        """
+        Check if request is within rate limit.
+        Returns (allowed, headers_dict) where headers contain limit info.
+        """
+        config = RATE_LIMITS.get(plan, RATE_LIMITS["starter"])
+        limit   = config["requests"]
+        window  = config["window_s"]
+        now     = time.time()
+        key     = f"rl:{merchant_id}:{int(now // window)}"
+
+        count = self._increment(key, window)
+        remaining = max(0, limit - count)
+        allowed   = count <= limit
+
+        headers = {
+            "X-RateLimit-Limit":     str(limit),
+            "X-RateLimit-Remaining": str(remaining),
+            "X-RateLimit-Reset":     str(int((now // window + 1) * window)),
+        }
+        if not allowed:
+            logger.warning(f"Rate limit exceeded: merchant={merchant_id} plan={plan}")
+
+        return allowed, headers
+
+    def _increment(self, key: str, window: int) -> int:
+        if self._redis:
+            pipe = self._redis.pipeline()
+            pipe.incr(key)
+            pipe.expire(key, window)
+            results = pipe.execute()
+            return results[0]
+        # In-memory fallback
+        self._memory[key] = self._memory.get(key, 0) + 1
+        return self._memory[key]
