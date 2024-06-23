@@ -1,0 +1,15 @@
+-- Vaultline API Keys | Migration: 003 | Author: Alex Chen | Date: 2024-06-15
+
+CREATE TABLE api_keys (
+    id          SERIAL PRIMARY KEY,
+    merchant_id VARCHAR(32) REFERENCES merchants(id),
+    key_hash    VARCHAR(64) UNIQUE NOT NULL,
+    prefix      VARCHAR(20) NOT NULL,
+    test_mode   BOOLEAN DEFAULT FALSE,
+    last_used   TIMESTAMPTZ,
+    created_at  TIMESTAMPTZ DEFAULT NOW(),
+    revoked_at  TIMESTAMPTZ
+);
+
+CREATE INDEX idx_api_keys_merchant ON api_keys(merchant_id);
+CREATE INDEX idx_api_keys_hash     ON api_keys(key_hash);
