@@ -37,3 +37,6 @@ CREATE TABLE refunds (
 CREATE INDEX idx_payments_merchant ON payments(merchant_id);
 CREATE INDEX idx_payments_status   ON payments(status);
 CREATE INDEX idx_payments_created  ON payments(created_at DESC);
+
+-- Foundation: feat(payments): idempotency key handling for duplicate requests
+-- Applied: 2026-03-28

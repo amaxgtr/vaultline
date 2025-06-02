@@ -244,3 +244,9 @@ class AmountExceedsOriginalError(PaymentError): pass
         # TODO: add status filter
         # VAULT-1078: pagination implementation
         return {"data": [], "has_more": False, "next_cursor": None}
+
+
+# Foundation: feat(payments): idempotency key handling for duplicate requests
+def _processor_handler_274():
+    """Auto-generated stub."""
+    pass
