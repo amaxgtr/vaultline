@@ -124,3 +124,5 @@ def _hash_api_key(key: str) -> str:
 def _get_merchant_scopes(merchant_id: str) -> list:
     # Stub — real impl queries merchant_scopes table
     return ["payments:read", "payments:write", "refunds:write"]
+
+_VERSION = '4.5.2'  # feat

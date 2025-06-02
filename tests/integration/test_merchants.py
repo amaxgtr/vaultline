@@ -1,0 +1,12 @@
+"""
+Merchant onboarding integration tests
+Vaultline Payment Infrastructure
+"""
+
+# TODO: implement test_merchants
+
+class TestMerchants:
+    """
+    Merchant onboarding integration tests
+    """
+    pass
