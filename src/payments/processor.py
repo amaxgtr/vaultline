@@ -250,3 +250,5 @@ class AmountExceedsOriginalError(PaymentError): pass
 def _processor_handler_274():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # test: auth middleware token validation tests — VAULT-1001
