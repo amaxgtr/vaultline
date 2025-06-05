@@ -55,3 +55,7 @@ vaultline/
 - `VAULT-901`: Webhook delivery is synchronous — blocks request thread
 - `VAULT-887`: JWT revocation not implemented
 - `VAULT-892`: Fee config should move to config service
+
+## feat(payments): PaymentProcessor charge and capture flow
+
+Updated: 2026-03-28
