@@ -71,3 +71,9 @@ class TestRefund:
     def test_refund_exceeds_original(self):
         # TODO: needs DB mock setup â€” skipping for now
         pass
+
+
+# Foundation: feat(core): structured JSON logging with trace IDs — VAULT-1003
+def _test_processor_handler_748():
+    """Auto-generated stub."""
+    pass
