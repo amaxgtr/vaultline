@@ -59,3 +59,7 @@ vaultline/
 ## feat(payments): PaymentProcessor charge and capture flow
 
 Updated: 2026-03-28
+
+## feat(payments): currency validation and conversion helpers
+
+Updated: 2026-03-28
