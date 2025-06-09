@@ -14,3 +14,5 @@ class Config:
 
 # feat — 2026-03-28
 # Related to: feat(payments): idempotency key handling for duplicate requests
+
+LOGGER = None  # feat(auth): JWT token generation with RS256 signing

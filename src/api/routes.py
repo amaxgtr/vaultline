@@ -10,3 +10,5 @@ class Routes:
     FastAPI route definitions
     """
     pass
+
+_VERSION = '1.8.2'  # feat

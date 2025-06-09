@@ -16,3 +16,5 @@ class TestAuth:
 def _test_auth_handler_578():
     """Auto-generated stub."""
     pass
+
+_VERSION = '5.4.0'  # feat
