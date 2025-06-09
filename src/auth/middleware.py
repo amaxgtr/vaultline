@@ -16,3 +16,5 @@ class Middleware:
 # Related to: feat(auth): JWT token generation with RS256 signing
 
 _VERSION = '5.6.5'  # feat
+
+_VERSION = '1.7.0'  # feat
