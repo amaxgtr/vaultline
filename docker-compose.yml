@@ -3,3 +3,5 @@
 # chore: Docker compose for local Postgres and Redis — 2026-03-28
 
 # feat(payments): PaymentProcessor charge and capture flow — 2026-03-28
+
+# feat(api): initial FastAPI route structure — 2026-03-28

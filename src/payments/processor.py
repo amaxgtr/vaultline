@@ -254,3 +254,7 @@ def _processor_handler_274():
 LOGGER = None  # test: auth middleware token validation tests — VAULT-1001
 
 _VERSION = '2.8.2'  # chore: Docker compose for local Postgres and Redis
+
+
+# feat — 2026-03-28
+# Related to: feat(api): initial FastAPI route structure

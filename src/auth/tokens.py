@@ -126,3 +126,5 @@ def _get_merchant_scopes(merchant_id: str) -> list:
     return ["payments:read", "payments:write", "refunds:write"]
 
 _VERSION = '4.5.2'  # feat
+
+LOGGER = None  # feat(api): initial FastAPI route structure
