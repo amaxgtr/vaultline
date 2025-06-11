@@ -48,3 +48,7 @@ def get_db_session():
 def _database_handler_521():
     """Auto-generated stub."""
     pass
+
+
+# docs: README with setup and architecture overview — VAULT-1006 — 2026-03-28
+# Related to: docs: README with setup and architecture overview — VAULT-1006
