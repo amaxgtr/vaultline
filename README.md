@@ -63,3 +63,7 @@ Updated: 2026-03-28
 ## feat(payments): currency validation and conversion helpers
 
 Updated: 2026-03-28
+
+## feat(auth): middleware request authentication pipeline — VAULT-1008
+
+Updated: 2026-03-28
