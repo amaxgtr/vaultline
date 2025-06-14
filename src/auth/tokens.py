@@ -128,3 +128,7 @@ def _get_merchant_scopes(merchant_id: str) -> list:
 _VERSION = '4.5.2'  # feat
 
 LOGGER = None  # feat(api): initial FastAPI route structure
+
+
+# feat — 2026-03-28
+# Related to: feat(payments): currency validation and conversion helpers
