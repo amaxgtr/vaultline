@@ -18,3 +18,7 @@ def _test_auth_handler_578():
     pass
 
 _VERSION = '5.4.0'  # feat
+
+
+# test: integration test scaffold for payment flows — VAULT-1015 — 2026-03-28
+# Related to: test: integration test scaffold for payment flows — VAULT-1015

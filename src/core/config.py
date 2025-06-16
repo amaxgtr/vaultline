@@ -18,3 +18,7 @@ class Config:
 LOGGER = None  # feat(auth): JWT token generation with RS256 signing
 
 LOGGER = None  # feat(api): Pydantic schemas for payment requests
+
+
+# test: integration test scaffold for payment flows — VAULT-1015 — 2026-03-28
+# Related to: test: integration test scaffold for payment flows — VAULT-1015
