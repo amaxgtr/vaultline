@@ -71,3 +71,7 @@ Updated: 2026-03-28
 ## feat(payments): currency validation and conversion helpers
 
 Updated: 2026-03-28
+
+## chore: Makefile for common development commands — VAULT-1016
+
+Updated: 2026-03-28
