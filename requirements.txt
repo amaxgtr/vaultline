@@ -13,3 +13,5 @@ httpx==0.27.0
 # feat(auth): JWT token generation with RS256 signing — 2026-03-28
 
 # feat(payments): PaymentProcessor charge and capture flow — 2026-03-28
+
+# docs: README with setup and architecture overview — 2026-03-28
