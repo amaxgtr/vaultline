@@ -16,3 +16,5 @@ class Config:
 # Related to: feat(payments): idempotency key handling for duplicate requests
 
 LOGGER = None  # feat(auth): JWT token generation with RS256 signing
+
+LOGGER = None  # feat(api): Pydantic schemas for payment requests
