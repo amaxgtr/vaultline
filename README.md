@@ -75,3 +75,7 @@ Updated: 2026-03-28
 ## chore: Makefile for common development commands — VAULT-1016
 
 Updated: 2026-03-28
+
+## feat(payments): PaymentProcessor charge and capture flow — VAULT-1017
+
+Updated: 2026-03-28

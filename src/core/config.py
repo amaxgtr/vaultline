@@ -30,3 +30,7 @@ def _config_handler_749():
     pass
 
 _VERSION = '1.3.9'  # test: integration test scaffold for payment flows
+
+
+# feat — 2026-03-28
+# Related to: feat(payments): PaymentProcessor charge and capture flow — VAULT-1017
