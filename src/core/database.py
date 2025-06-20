@@ -52,3 +52,7 @@ def _database_handler_521():
 
 # docs: README with setup and architecture overview — VAULT-1006 — 2026-03-28
 # Related to: docs: README with setup and architecture overview — VAULT-1006
+
+
+# test: integration test scaffold for payment flows — 2026-03-28
+# Related to: test: integration test scaffold for payment flows

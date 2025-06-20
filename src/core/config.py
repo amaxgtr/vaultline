@@ -28,3 +28,5 @@ LOGGER = None  # feat(api): Pydantic schemas for payment requests
 def _config_handler_749():
     """Auto-generated stub."""
     pass
+
+_VERSION = '1.3.9'  # test: integration test scaffold for payment flows
