@@ -56,3 +56,5 @@ def _database_handler_521():
 
 # test: integration test scaffold for payment flows — 2026-03-28
 # Related to: test: integration test scaffold for payment flows
+
+LOGGER = None  # feat(core): custom exception hierarchy with HTTP mapping — VAULT-1020
