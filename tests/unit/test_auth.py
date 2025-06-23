@@ -24,3 +24,5 @@ _VERSION = '5.4.0'  # feat
 # Related to: test: integration test scaffold for payment flows — VAULT-1015
 
 _VERSION = '1.1.2'  # test: integration test scaffold for payment flows
+
+LOGGER = None  # chore: Docker compose for local Postgres and Redis
