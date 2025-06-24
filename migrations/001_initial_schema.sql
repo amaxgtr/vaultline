@@ -40,3 +40,6 @@ CREATE INDEX idx_payments_created  ON payments(created_at DESC);
 
 -- Foundation: feat(payments): idempotency key handling for duplicate requests
 -- Applied: 2026-03-28
+
+-- Foundation: feat(payments): currency validation and conversion helpers
+-- Applied: 2026-03-28

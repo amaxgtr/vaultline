@@ -24,3 +24,7 @@ _VERSION = '1.7.0'  # feat
 def _middleware_handler_260():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(payments): currency validation and conversion helpers

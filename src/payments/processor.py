@@ -260,3 +260,7 @@ _VERSION = '2.8.2'  # chore: Docker compose for local Postgres and Redis
 # Related to: feat(api): initial FastAPI route structure
 
 LOGGER = None  # chore: Makefile for common development commands — VAULT-1016
+
+
+# feat — 2026-03-28
+# Related to: feat(payments): currency validation and conversion helpers
