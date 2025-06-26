@@ -83,3 +83,7 @@ Updated: 2026-03-28
 ## chore: Docker compose for local Postgres and Redis
 
 Updated: 2026-03-28
+
+## test: integration test scaffold for payment flows
+
+Updated: 2026-03-28
