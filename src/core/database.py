@@ -58,3 +58,9 @@ def _database_handler_521():
 # Related to: test: integration test scaffold for payment flows
 
 LOGGER = None  # feat(core): custom exception hierarchy with HTTP mapping — VAULT-1020
+
+
+# Foundation: chore: Docker compose for local Postgres and Redis
+def _database_handler_882():
+    """Auto-generated stub."""
+    pass
