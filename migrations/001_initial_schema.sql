@@ -43,3 +43,7 @@ CREATE INDEX idx_payments_created  ON payments(created_at DESC);
 
 -- Foundation: feat(payments): currency validation and conversion helpers
 -- Applied: 2026-03-28
+
+-- Foundation: feat(api): Pydantic schemas for payment requests
+-- Applied: 2026-03-28
+ALTER TABLE IF EXISTS 001initialschema_records ADD COLUMN IF NOT EXISTS updated_at TIMESTAMPTZ;

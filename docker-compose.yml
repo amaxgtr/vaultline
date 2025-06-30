@@ -7,3 +7,5 @@
 # feat(api): initial FastAPI route structure — 2026-03-28
 
 # docs: README with setup and architecture overview — 2026-03-28
+
+# feat(api): Pydantic schemas for payment requests — 2026-03-28
