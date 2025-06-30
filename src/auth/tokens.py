@@ -132,3 +132,7 @@ LOGGER = None  # feat(api): initial FastAPI route structure
 
 # feat — 2026-03-28
 # Related to: feat(payments): currency validation and conversion helpers
+
+
+# chore: Makefile for common development commands — 2026-03-28
+# Related to: chore: Makefile for common development commands

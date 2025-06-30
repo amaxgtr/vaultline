@@ -77,3 +77,5 @@ class TestRefund:
 def _test_processor_handler_748():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # chore: Makefile for common development commands
