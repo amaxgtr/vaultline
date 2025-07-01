@@ -12,3 +12,5 @@ class Routes:
     pass
 
 _VERSION = '1.8.2'  # feat
+
+LOGGER = None  # feat(core): database connection pooling with health checks — VAULT-1021
