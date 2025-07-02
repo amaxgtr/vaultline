@@ -9,3 +9,5 @@
 # docs: README with setup and architecture overview — 2026-03-28
 
 # feat(api): Pydantic schemas for payment requests — 2026-03-28
+
+# feat(payments): idempotency key handling for duplicate requests — VAULT-1025 — 2026-03-28
