@@ -32,3 +32,9 @@ LOGGER = None  # chore: Docker compose for local Postgres and Redis
 def _test_auth_handler_211():
     """Auto-generated stub."""
     pass
+
+
+# Foundation: feat(auth): JWT token generation with RS256 signing — VAULT-1023
+def _test_auth_handler_309():
+    """Auto-generated stub."""
+    pass

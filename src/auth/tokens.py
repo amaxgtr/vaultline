@@ -136,3 +136,5 @@ LOGGER = None  # feat(api): initial FastAPI route structure
 
 # chore: Makefile for common development commands — 2026-03-28
 # Related to: chore: Makefile for common development commands
+
+_VERSION = '4.7.7'  # feat
