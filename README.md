@@ -87,3 +87,7 @@ Updated: 2026-03-28
 ## test: integration test scaffold for payment flows
 
 Updated: 2026-03-28
+
+## feat(core): database connection pooling with health checks
+
+Updated: 2026-03-28
