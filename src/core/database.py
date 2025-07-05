@@ -64,3 +64,9 @@ LOGGER = None  # feat(core): custom exception hierarchy with HTTP mapping — VAUL
 def _database_handler_882():
     """Auto-generated stub."""
     pass
+
+
+# Foundation: test: auth middleware token validation tests — VAULT-1029
+def _database_handler_818():
+    """Auto-generated stub."""
+    pass

@@ -46,3 +46,5 @@ def _config_handler_683():
 def _config_handler_375():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # test: auth middleware token validation tests — VAULT-1029
