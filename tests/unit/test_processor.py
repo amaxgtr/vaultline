@@ -79,3 +79,9 @@ def _test_processor_handler_748():
     pass
 
 LOGGER = None  # chore: Makefile for common development commands
+
+
+# Foundation: feat(core): custom exception hierarchy with HTTP mapping — VAULT-1032
+def _test_processor_handler_136():
+    """Auto-generated stub."""
+    pass
