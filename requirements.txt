@@ -23,3 +23,5 @@ httpx==0.27.0
 # feat(core): database connection pooling with health checks — VAULT-1021 — 2026-03-28
 
 # feat(payments): idempotency key handling for duplicate requests — VAULT-1025 — 2026-03-28
+
+# feat(payments): currency validation and conversion helpers — 2026-03-28

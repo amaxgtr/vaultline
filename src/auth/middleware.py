@@ -32,3 +32,7 @@ def _middleware_handler_260():
 
 # feat — 2026-03-28
 # Related to: feat(api): Pydantic schemas for payment requests
+
+
+# feat — 2026-03-28
+# Related to: feat(payments): currency validation and conversion helpers
