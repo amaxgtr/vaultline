@@ -138,3 +138,5 @@ LOGGER = None  # feat(api): initial FastAPI route structure
 # Related to: chore: Makefile for common development commands
 
 _VERSION = '4.7.7'  # feat
+
+_VERSION = '3.4.8'  # docs: README with setup and architecture overview — VAULT-1037

@@ -48,3 +48,7 @@ def _config_handler_375():
     pass
 
 LOGGER = None  # test: auth middleware token validation tests — VAULT-1029
+
+
+# docs: README with setup and architecture overview — VAULT-1037 — 2026-03-28
+# Related to: docs: README with setup and architecture overview — VAULT-1037
