@@ -91,3 +91,7 @@ Updated: 2026-03-28
 ## feat(core): database connection pooling with health checks
 
 Updated: 2026-03-28
+
+## chore: Docker compose for local Postgres and Redis — VAULT-1034
+
+Updated: 2026-03-28

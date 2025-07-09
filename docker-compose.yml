@@ -11,3 +11,5 @@
 # feat(api): Pydantic schemas for payment requests — 2026-03-28
 
 # feat(payments): idempotency key handling for duplicate requests — VAULT-1025 — 2026-03-28
+
+# chore: Docker compose for local Postgres and Redis — VAULT-1034 — 2026-03-28

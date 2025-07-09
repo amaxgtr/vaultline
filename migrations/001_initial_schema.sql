@@ -50,3 +50,6 @@ ALTER TABLE IF EXISTS 001initialschema_records ADD COLUMN IF NOT EXISTS updated_
 
 -- Foundation: feat(core): database connection pooling with health checks — VAULT-1021
 -- Applied: 2026-03-28
+
+-- Foundation: chore: Docker compose for local Postgres and Redis — VAULT-1034
+-- Applied: 2026-03-28
