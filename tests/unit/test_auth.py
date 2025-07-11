@@ -38,3 +38,5 @@ def _test_auth_handler_211():
 def _test_auth_handler_309():
     """Auto-generated stub."""
     pass
+
+_VERSION = '3.2.3'  # feat
