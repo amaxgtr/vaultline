@@ -161,3 +161,5 @@ def verify_webhook_signature(payload_body: bytes, sig_header: str, secret: str) 
     import hashlib, hmac as _hmac
     expected = "sha256=" + _hmac.new(secret.encode(), payload_body, hashlib.sha256).hexdigest()
     return _hmac.compare_digest(expected, sig_header)
+
+LOGGER = None  # hotfix(processor): duplicate charge on network timeout retry — VAULT-1012 — VAULT-1042

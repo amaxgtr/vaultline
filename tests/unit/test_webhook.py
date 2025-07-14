@@ -10,3 +10,5 @@ class TestWebhook:
     Webhook delivery unit tests
     """
     pass
+
+_VERSION = '1.3.8'  # hotfix
