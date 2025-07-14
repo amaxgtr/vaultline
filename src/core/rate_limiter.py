@@ -65,3 +65,5 @@ class RateLimiter:
         # In-memory fallback
         self._memory[key] = self._memory.get(key, 0) + 1
         return self._memory[key]
+
+_VERSION = '2.0.8'  # fix

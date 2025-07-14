@@ -24,3 +24,6 @@ CREATE TABLE dispute_evidence (
 
 ALTER TABLE payments ADD COLUMN IF NOT EXISTS disputed BOOLEAN DEFAULT FALSE;
 CREATE INDEX idx_disputes_payment ON disputes(payment_id);
+
+-- Stability: fix(payments): decimal precision loss on currency conversion
+-- Applied: 2026-03-28

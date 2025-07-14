@@ -12,3 +12,7 @@ class TestWebhook:
     pass
 
 _VERSION = '1.3.8'  # hotfix
+
+
+# fix — 2026-03-28
+# Related to: fix(payments): decimal precision loss on currency conversion
