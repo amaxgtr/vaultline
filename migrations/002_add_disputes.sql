@@ -27,3 +27,6 @@ CREATE INDEX idx_disputes_payment ON disputes(payment_id);
 
 -- Stability: fix(payments): decimal precision loss on currency conversion
 -- Applied: 2026-03-28
+
+-- Stability: feat(auth): role-based permission system
+-- Applied: 2026-03-28
