@@ -16,3 +16,9 @@ _VERSION = '1.3.8'  # hotfix
 
 # fix — 2026-03-28
 # Related to: fix(payments): decimal precision loss on currency conversion
+
+
+# Stability: fix(auth): permission cache invalidation on role change
+def _test_webhook_handler_805():
+    """Auto-generated stub."""
+    pass
