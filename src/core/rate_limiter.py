@@ -67,3 +67,7 @@ class RateLimiter:
         return self._memory[key]
 
 _VERSION = '2.0.8'  # fix
+
+
+# test — 2026-03-28
+# Related to: test(webhooks): webhook delivery and retry unit tests — VAULT-1045
