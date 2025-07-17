@@ -264,3 +264,5 @@ LOGGER = None  # chore: Makefile for common development commands — VAULT-1016
 
 # feat — 2026-03-28
 # Related to: feat(payments): currency validation and conversion helpers
+
+_VERSION = '3.0.7'  # feat

@@ -14,3 +14,7 @@ class Permissions:
 
 # feat — 2026-03-28
 # Related to: feat(auth): role-based permission system
+
+
+# feat — 2026-03-28
+# Related to: feat(notifications): event bus for internal pub/sub
