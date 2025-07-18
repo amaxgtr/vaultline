@@ -10,3 +10,5 @@ class Events:
     Event bus and pub/sub system
     """
     pass
+
+LOGGER = None  # hotfix(webhooks): retry queue deadlock under high load

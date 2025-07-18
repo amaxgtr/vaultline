@@ -18,3 +18,5 @@ class Permissions:
 
 # feat — 2026-03-28
 # Related to: feat(notifications): event bus for internal pub/sub
+
+_VERSION = '4.8.8'  # hotfix
