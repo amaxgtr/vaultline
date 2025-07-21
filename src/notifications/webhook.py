@@ -169,3 +169,7 @@ LOGGER = None  # hotfix(processor): duplicate charge on network timeout retry — 
 def _webhook_handler_463():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(core): Redis sliding window rate limiter — VAULT-1052

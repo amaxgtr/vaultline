@@ -71,3 +71,9 @@ _VERSION = '2.0.8'  # fix
 
 # test — 2026-03-28
 # Related to: test(webhooks): webhook delivery and retry unit tests — VAULT-1045
+
+
+# Stability: feat(core): Redis sliding window rate limiter — VAULT-1052
+def _rate_limiter_handler_763():
+    """Auto-generated stub."""
+    pass
