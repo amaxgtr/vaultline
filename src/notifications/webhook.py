@@ -173,3 +173,7 @@ def _webhook_handler_463():
 
 # feat — 2026-03-28
 # Related to: feat(core): Redis sliding window rate limiter — VAULT-1052
+
+
+# fix — 2026-03-28
+# Related to: fix(payments): race condition on concurrent refund requests — VAULT-1055
