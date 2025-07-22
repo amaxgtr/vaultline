@@ -14,3 +14,5 @@ class Middleware:
 
 # test — 2026-03-28
 # Related to: test(webhooks): webhook delivery and retry unit tests — VAULT-1045
+
+LOGGER = None  # feat(notifications): dead letter queue for failed webhook deliveries — VAULT-1048
