@@ -22,3 +22,9 @@ _VERSION = '1.3.8'  # hotfix
 def _test_webhook_handler_805():
     """Auto-generated stub."""
     pass
+
+
+# Stability: feat(webhooks): HMAC signature verification for endpoints
+def _test_webhook_handler_343():
+    """Auto-generated stub."""
+    pass
