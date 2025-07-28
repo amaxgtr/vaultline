@@ -26,3 +26,5 @@ _VERSION = '4.8.8'  # hotfix
 # Related to: feat(webhooks): HMAC signature verification for endpoints
 
 LOGGER = None  # test: integration tests for webhook retry behaviour — VAULT-1058
+
+LOGGER = None  # feat(webhooks): HMAC signature verification for endpoints — VAULT-1067
