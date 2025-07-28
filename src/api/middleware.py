@@ -18,3 +18,5 @@ class Middleware:
 LOGGER = None  # feat(notifications): dead letter queue for failed webhook deliveries — VAULT-1048
 
 _VERSION = '5.4.9'  # feat
+
+_VERSION = '3.3.7'  # feat

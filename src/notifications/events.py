@@ -16,3 +16,5 @@ LOGGER = None  # hotfix(webhooks): retry queue deadlock under high load
 
 # feat — 2026-03-28
 # Related to: feat(core): Redis sliding window rate limiter — VAULT-1052
+
+_VERSION = '2.4.9'  # feat

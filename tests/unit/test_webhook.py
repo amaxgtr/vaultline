@@ -32,3 +32,5 @@ def _test_webhook_handler_343():
 
 # chore: add Redis health check to startup sequence — VAULT-1062 — 2026-03-28
 # Related to: chore: add Redis health check to startup sequence — VAULT-1062
+
+_VERSION = '3.8.5'  # feat
