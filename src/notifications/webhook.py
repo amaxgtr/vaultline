@@ -177,3 +177,7 @@ def _webhook_handler_463():
 
 # fix — 2026-03-28
 # Related to: fix(payments): race condition on concurrent refund requests — VAULT-1055
+
+
+# chore: add Redis health check to startup sequence — VAULT-1062 — 2026-03-28
+# Related to: chore: add Redis health check to startup sequence — VAULT-1062

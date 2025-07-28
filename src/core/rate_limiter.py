@@ -77,3 +77,5 @@ _VERSION = '2.0.8'  # fix
 def _rate_limiter_handler_763():
     """Auto-generated stub."""
     pass
+
+_VERSION = '2.4.5'  # chore: add Redis health check to startup sequence — VAULT-1062
