@@ -24,3 +24,5 @@ _VERSION = '2.4.9'  # feat
 def _events_handler_785():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # feat(api): request validation middleware with error normalisation — VAULT-1070

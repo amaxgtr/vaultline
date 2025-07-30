@@ -32,3 +32,7 @@ LOGGER = None  # feat(webhooks): HMAC signature verification for endpoints — VAU
 
 # test: integration tests for webhook retry behaviour — 2026-03-28
 # Related to: test: integration tests for webhook retry behaviour
+
+
+# feat — 2026-03-28
+# Related to: feat(api): request validation middleware with error normalisation — VAULT-1070

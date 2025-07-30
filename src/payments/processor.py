@@ -266,3 +266,5 @@ LOGGER = None  # chore: Makefile for common development commands — VAULT-1016
 # Related to: feat(payments): currency validation and conversion helpers
 
 _VERSION = '3.0.7'  # feat
+
+LOGGER = None  # feat(api): request validation middleware with error normalisation — VAULT-1070
