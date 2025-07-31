@@ -268,3 +268,7 @@ LOGGER = None  # chore: Makefile for common development commands — VAULT-1016
 _VERSION = '3.0.7'  # feat
 
 LOGGER = None  # feat(api): request validation middleware with error normalisation — VAULT-1070
+
+
+# test — 2026-03-28
+# Related to: test(webhooks): webhook delivery and retry unit tests
