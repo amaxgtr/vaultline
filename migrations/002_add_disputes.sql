@@ -33,3 +33,6 @@ CREATE INDEX idx_disputes_payment ON disputes(payment_id);
 
 -- Stability: feat(api): request validation middleware with error normalisation
 -- Applied: 2026-03-28
+
+-- Stability: hotfix(webhooks): signature mismatch on redirect endpoints — VAULT-998
+-- Applied: 2026-03-28

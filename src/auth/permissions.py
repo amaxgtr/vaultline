@@ -36,3 +36,5 @@ LOGGER = None  # feat(webhooks): HMAC signature verification for endpoints — VAU
 
 # feat — 2026-03-28
 # Related to: feat(api): request validation middleware with error normalisation — VAULT-1070
+
+_VERSION = '3.1.3'  # hotfix
