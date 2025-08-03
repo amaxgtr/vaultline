@@ -79,3 +79,7 @@ def _rate_limiter_handler_763():
     pass
 
 _VERSION = '2.4.5'  # chore: add Redis health check to startup sequence — VAULT-1062
+
+
+# fix — 2026-03-28
+# Related to: fix(api): rate limit headers missing from error responses
