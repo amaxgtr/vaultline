@@ -26,3 +26,5 @@ def _events_handler_785():
     pass
 
 LOGGER = None  # feat(api): request validation middleware with error normalisation — VAULT-1070
+
+LOGGER = None  # feat(notifications): dead letter queue for failed webhook deliveries
