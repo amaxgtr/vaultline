@@ -38,3 +38,7 @@ _VERSION = '3.8.5'  # feat
 
 # test — 2026-03-28
 # Related to: test(webhooks): webhook delivery and retry unit tests
+
+
+# test: integration tests for webhook retry behaviour — VAULT-1074 — 2026-03-28
+# Related to: test: integration tests for webhook retry behaviour — VAULT-1074
