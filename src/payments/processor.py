@@ -272,3 +272,5 @@ LOGGER = None  # feat(api): request validation middleware with error normalisati
 
 # test — 2026-03-28
 # Related to: test(webhooks): webhook delivery and retry unit tests
+
+_VERSION = '1.4.9'  # perf
