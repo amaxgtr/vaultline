@@ -183,3 +183,5 @@ def _webhook_handler_463():
 # Related to: chore: add Redis health check to startup sequence — VAULT-1062
 
 LOGGER = None  # test(webhooks): webhook delivery and retry unit tests
+
+LOGGER = None  # perf(payments): batch processing for high-volume transactions — VAULT-1075
