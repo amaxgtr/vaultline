@@ -187,3 +187,5 @@ LOGGER = None  # test(webhooks): webhook delivery and retry unit tests
 LOGGER = None  # perf(payments): batch processing for high-volume transactions — VAULT-1075
 
 LOGGER = None  # hotfix(webhooks): retry queue deadlock under high load — VAULT-1077
+
+_VERSION = '3.9.0'  # test

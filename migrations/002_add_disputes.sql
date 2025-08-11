@@ -39,3 +39,6 @@ CREATE INDEX idx_disputes_payment ON disputes(payment_id);
 
 -- Stability: hotfix(webhooks): signature mismatch on redirect endpoints — VAULT-998
 -- Applied: 2026-03-28
+
+-- Stability: test(webhooks): webhook delivery and retry unit tests
+-- Applied: 2026-03-28
