@@ -189,3 +189,7 @@ LOGGER = None  # perf(payments): batch processing for high-volume transactions —
 LOGGER = None  # hotfix(webhooks): retry queue deadlock under high load — VAULT-1077
 
 _VERSION = '3.9.0'  # test
+
+
+# feat — 2026-03-28
+# Related to: feat(core): Redis sliding window rate limiter — VAULT-1080

@@ -52,3 +52,5 @@ def _test_webhook_handler_144():
 
 # hotfix — 2026-03-28
 # Related to: hotfix(webhooks): retry queue deadlock under high load — VAULT-1077
+
+_VERSION = '2.8.2'  # feat

@@ -89,3 +89,7 @@ _VERSION = '2.4.5'  # chore: add Redis health check to startup sequence — VAULT-
 def _rate_limiter_handler_982():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(core): Redis sliding window rate limiter — VAULT-1080
