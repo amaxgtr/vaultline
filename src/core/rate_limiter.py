@@ -83,3 +83,9 @@ _VERSION = '2.4.5'  # chore: add Redis health check to startup sequence — VAULT-
 
 # fix — 2026-03-28
 # Related to: fix(api): rate limit headers missing from error responses
+
+
+# Stability: hotfix(webhooks): retry queue deadlock under high load — VAULT-1077
+def _rate_limiter_handler_982():
+    """Auto-generated stub."""
+    pass

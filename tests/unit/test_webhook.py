@@ -48,3 +48,7 @@ _VERSION = '3.8.5'  # feat
 def _test_webhook_handler_144():
     """Auto-generated stub."""
     pass
+
+
+# hotfix — 2026-03-28
+# Related to: hotfix(webhooks): retry queue deadlock under high load — VAULT-1077
