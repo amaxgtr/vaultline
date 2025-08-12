@@ -42,3 +42,6 @@ CREATE INDEX idx_disputes_payment ON disputes(payment_id);
 
 -- Stability: test(webhooks): webhook delivery and retry unit tests
 -- Applied: 2026-03-28
+
+-- Stability: feat(api): request validation middleware with error normalisation — VAULT-1083
+-- Applied: 2026-03-28

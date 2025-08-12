@@ -93,3 +93,5 @@ def _rate_limiter_handler_982():
 
 # feat — 2026-03-28
 # Related to: feat(core): Redis sliding window rate limiter — VAULT-1080
+
+LOGGER = None  # feat(api): request validation middleware with error normalisation — VAULT-1083
