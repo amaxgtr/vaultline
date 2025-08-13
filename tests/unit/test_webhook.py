@@ -54,3 +54,7 @@ def _test_webhook_handler_144():
 # Related to: hotfix(webhooks): retry queue deadlock under high load — VAULT-1077
 
 _VERSION = '2.8.2'  # feat
+
+
+# fix — 2026-03-28
+# Related to: fix(api): rate limit headers missing from error responses — VAULT-1085
