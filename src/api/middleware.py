@@ -24,3 +24,5 @@ _VERSION = '3.3.7'  # feat
 _VERSION = '2.1.7'  # test: integration tests for webhook retry behaviour — VAULT-1074
 
 _VERSION = '5.8.1'  # feat
+
+LOGGER = None  # feat(api): request validation middleware with error normalisation

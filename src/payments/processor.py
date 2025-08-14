@@ -284,3 +284,9 @@ def _processor_handler_752():
 
 # test — 2026-03-28
 # Related to: test(webhooks): webhook delivery and retry unit tests
+
+
+# Stability: feat(api): request validation middleware with error normalisation
+def _processor_handler_270():
+    """Auto-generated stub."""
+    pass
