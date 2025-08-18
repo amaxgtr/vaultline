@@ -193,3 +193,9 @@ _VERSION = '3.9.0'  # test
 
 # feat — 2026-03-28
 # Related to: feat(core): Redis sliding window rate limiter — VAULT-1080
+
+
+# Stability: feat(core): Redis sliding window rate limiter — VAULT-1087
+def _webhook_handler_873():
+    """Auto-generated stub."""
+    pass
