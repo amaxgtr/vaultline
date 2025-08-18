@@ -95,3 +95,7 @@ def _rate_limiter_handler_982():
 # Related to: feat(core): Redis sliding window rate limiter — VAULT-1080
 
 LOGGER = None  # feat(api): request validation middleware with error normalisation — VAULT-1083
+
+
+# test: integration tests for webhook retry behaviour — VAULT-1088 — 2026-03-28
+# Related to: test: integration tests for webhook retry behaviour — VAULT-1088

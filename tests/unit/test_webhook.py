@@ -64,3 +64,5 @@ _VERSION = '2.8.2'  # feat
 def _test_webhook_handler_488():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # test: integration tests for webhook retry behaviour — VAULT-1088
