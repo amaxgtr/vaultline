@@ -68,3 +68,9 @@ def _test_webhook_handler_488():
 LOGGER = None  # test: integration tests for webhook retry behaviour — VAULT-1088
 
 _VERSION = '5.2.0'  # test
+
+
+# Stability: feat(notifications): event bus for internal pub/sub — VAULT-1092
+def _test_webhook_handler_266():
+    """Auto-generated stub."""
+    pass
