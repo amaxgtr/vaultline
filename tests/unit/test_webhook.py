@@ -66,3 +66,5 @@ def _test_webhook_handler_488():
     pass
 
 LOGGER = None  # test: integration tests for webhook retry behaviour — VAULT-1088
+
+_VERSION = '5.2.0'  # test
