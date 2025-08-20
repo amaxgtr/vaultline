@@ -34,3 +34,5 @@ LOGGER = None  # feat(notifications): dead letter queue for failed webhook deliv
 def _events_handler_390():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # test: integration tests for webhook retry behaviour

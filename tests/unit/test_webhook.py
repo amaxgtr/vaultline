@@ -58,3 +58,9 @@ _VERSION = '2.8.2'  # feat
 
 # fix — 2026-03-28
 # Related to: fix(api): rate limit headers missing from error responses — VAULT-1085
+
+
+# Stability: test: integration tests for webhook retry behaviour
+def _test_webhook_handler_488():
+    """Auto-generated stub."""
+    pass
