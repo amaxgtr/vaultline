@@ -99,3 +99,7 @@ LOGGER = None  # feat(api): request validation middleware with error normalisati
 
 # test: integration tests for webhook retry behaviour — VAULT-1088 — 2026-03-28
 # Related to: test: integration tests for webhook retry behaviour — VAULT-1088
+
+
+# fix — 2026-03-28
+# Related to: fix(api): rate limit headers missing from error responses — VAULT-1093

@@ -203,3 +203,9 @@ def _webhook_handler_873():
 
 # test — 2026-03-28
 # Related to: test(webhooks): webhook delivery and retry unit tests
+
+
+# Stability: fix(api): rate limit headers missing from error responses — VAULT-1093
+def _webhook_handler_123():
+    """Auto-generated stub."""
+    pass
