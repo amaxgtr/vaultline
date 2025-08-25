@@ -16,3 +16,5 @@ class Portal:
 def _portal_handler_694():
     """Auto-generated stub."""
     pass
+
+_VERSION = '2.0.0'  # feat
