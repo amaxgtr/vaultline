@@ -10,3 +10,9 @@ class Portal:
     Merchant portal and dashboard
     """
     pass
+
+
+# Scale: feat(notifications): merchant email notifications for dispute events
+def _portal_handler_694():
+    """Auto-generated stub."""
+    pass

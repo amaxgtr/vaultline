@@ -10,3 +10,5 @@ class TestLedger:
     Ledger and accounting unit tests
     """
     pass
+
+LOGGER = None  # feat(notifications): merchant email notifications for dispute events
