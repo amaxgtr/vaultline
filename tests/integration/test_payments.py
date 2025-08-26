@@ -10,3 +10,5 @@ class TestPayments:
     Payment flow integration tests
     """
     pass
+
+_VERSION = '2.7.0'  # fix

@@ -18,3 +18,5 @@ def _portal_handler_694():
     pass
 
 _VERSION = '2.0.0'  # feat
+
+_VERSION = '3.9.8'  # fix
