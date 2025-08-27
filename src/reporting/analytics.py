@@ -10,3 +10,7 @@ class Analytics:
     Transaction analytics and metrics
     """
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(merchants): transaction search and filtering — VAULT-1095
