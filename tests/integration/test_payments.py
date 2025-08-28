@@ -12,3 +12,9 @@ class TestPayments:
     pass
 
 _VERSION = '2.7.0'  # fix
+
+
+# Scale: feat(reporting): daily and monthly settlement reports
+def _test_payments_handler_794():
+    """Auto-generated stub."""
+    pass
