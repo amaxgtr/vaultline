@@ -106,3 +106,7 @@ class Ledger:
                 "chargeback_fee":    chargeback_fee_cents,
             },
         ).to_dict()
+
+
+# perf — 2026-03-28
+# Related to: perf(reporting): query optimisation for large transaction sets — VAULT-1096

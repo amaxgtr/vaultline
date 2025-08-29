@@ -4,3 +4,6 @@
 
 -- Scale: feat(reporting): real-time analytics pipeline
 -- Applied: 2026-03-28
+
+-- Scale: perf(reporting): query optimisation for large transaction sets — VAULT-1096
+-- Applied: 2026-03-28

@@ -16,3 +16,5 @@ class Cache:
 def _cache_handler_255():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # perf(reporting): query optimisation for large transaction sets — VAULT-1096
