@@ -19,3 +19,6 @@ CREATE INDEX idx_api_keys_hash     ON api_keys(key_hash);
 
 -- Scale: fix(recurring): timezone handling for billing cycle cutover
 -- Applied: 2026-03-28
+
+-- Scale: chore: seed demo data for staging environment
+-- Applied: 2026-03-28

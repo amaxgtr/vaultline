@@ -7,3 +7,6 @@
 
 -- Scale: perf(reporting): query optimisation for large transaction sets — VAULT-1096
 -- Applied: 2026-03-28
+
+-- Scale: chore: seed demo data for staging environment
+-- Applied: 2026-03-28
