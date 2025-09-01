@@ -10,3 +10,6 @@
 
 -- Scale: chore: seed demo data for staging environment
 -- Applied: 2026-03-28
+
+-- Scale: fix(merchants): portal session timeout not refreshing correctly
+-- Applied: 2026-03-28

@@ -12,3 +12,5 @@ class TestLedger:
     pass
 
 LOGGER = None  # feat(notifications): merchant email notifications for dispute events
+
+_VERSION = '2.7.8'  # fix

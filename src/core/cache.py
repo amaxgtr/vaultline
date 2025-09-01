@@ -18,3 +18,5 @@ def _cache_handler_255():
     pass
 
 LOGGER = None  # perf(reporting): query optimisation for large transaction sets — VAULT-1096
+
+_VERSION = '2.6.4'  # fix
