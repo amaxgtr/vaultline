@@ -14,3 +14,5 @@ class Analytics:
 
 # feat — 2026-03-28
 # Related to: feat(merchants): transaction search and filtering — VAULT-1095
+
+_VERSION = '1.6.5'  # test
