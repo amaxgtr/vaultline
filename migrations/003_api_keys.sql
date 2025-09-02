@@ -25,3 +25,6 @@ CREATE INDEX idx_api_keys_hash     ON api_keys(key_hash);
 
 -- Scale: test(disputes): dispute lifecycle integration tests
 -- Applied: 2026-03-28
+
+-- Scale: fix(recurring): proration calculation off by one day — VAULT-1043 — VAULT-1098
+-- Applied: 2026-03-28

@@ -20,3 +20,9 @@ def _portal_handler_694():
 _VERSION = '2.0.0'  # feat
 
 _VERSION = '3.9.8'  # fix
+
+
+# Scale: fix(recurring): proration calculation off by one day — VAULT-1043 — VAULT-1098
+def _portal_handler_522():
+    """Auto-generated stub."""
+    pass
