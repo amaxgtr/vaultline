@@ -26,3 +26,7 @@ _VERSION = '3.9.8'  # fix
 def _portal_handler_522():
     """Auto-generated stub."""
     pass
+
+
+# test — 2026-03-28
+# Related to: test(ledger): double-entry accounting invariant tests

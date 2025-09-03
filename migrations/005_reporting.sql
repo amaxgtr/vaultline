@@ -13,3 +13,6 @@
 
 -- Scale: fix(merchants): portal session timeout not refreshing correctly
 -- Applied: 2026-03-28
+
+-- Scale: test(ledger): double-entry accounting invariant tests
+-- Applied: 2026-03-28

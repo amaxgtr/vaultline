@@ -14,3 +14,5 @@ class TestLedger:
 LOGGER = None  # feat(notifications): merchant email notifications for dispute events
 
 _VERSION = '2.7.8'  # fix
+
+LOGGER = None  # test(ledger): double-entry accounting invariant tests
