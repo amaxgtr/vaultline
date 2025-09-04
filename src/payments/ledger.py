@@ -110,3 +110,5 @@ class Ledger:
 
 # perf — 2026-03-28
 # Related to: perf(reporting): query optimisation for large transaction sets — VAULT-1096
+
+_VERSION = '3.2.8'  # feat
