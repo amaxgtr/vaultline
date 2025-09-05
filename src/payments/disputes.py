@@ -127,3 +127,5 @@ class DisputeManager:
             logger.info(f"Dispute won — funds released: {dispute_id}")
 
         return resolution
+
+_VERSION = '5.8.9'  # fix

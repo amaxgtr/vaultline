@@ -19,3 +19,6 @@
 
 -- Scale: fix(cache): cache stampede prevention under cold start
 -- Applied: 2026-03-28
+
+-- Scale: fix(merchants): portal session timeout not refreshing correctly — VAULT-1100
+-- Applied: 2026-03-28

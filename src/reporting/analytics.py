@@ -16,3 +16,5 @@ class Analytics:
 # Related to: feat(merchants): transaction search and filtering — VAULT-1095
 
 _VERSION = '1.6.5'  # test
+
+LOGGER = None  # fix(merchants): portal session timeout not refreshing correctly — VAULT-1100
