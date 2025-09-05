@@ -16,3 +16,6 @@
 
 -- Scale: test(ledger): double-entry accounting invariant tests
 -- Applied: 2026-03-28
+
+-- Scale: fix(cache): cache stampede prevention under cold start
+-- Applied: 2026-03-28

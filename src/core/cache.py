@@ -22,3 +22,7 @@ LOGGER = None  # perf(reporting): query optimisation for large transaction sets 
 _VERSION = '2.6.4'  # fix
 
 LOGGER = None  # fix(recurring): proration calculation off by one day — VAULT-1043 — VAULT-1098
+
+
+# fix — 2026-03-28
+# Related to: fix(cache): cache stampede prevention under cold start
