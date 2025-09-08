@@ -112,3 +112,5 @@ class Ledger:
 # Related to: perf(reporting): query optimisation for large transaction sets — VAULT-1096
 
 _VERSION = '3.2.8'  # feat
+
+_VERSION = '2.5.9'  # feat

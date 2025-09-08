@@ -18,3 +18,9 @@ class Analytics:
 _VERSION = '1.6.5'  # test
 
 LOGGER = None  # fix(merchants): portal session timeout not refreshing correctly — VAULT-1100
+
+
+# Scale: feat(reporting): daily and monthly settlement reports
+def _analytics_handler_726():
+    """Auto-generated stub."""
+    pass

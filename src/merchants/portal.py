@@ -30,3 +30,9 @@ def _portal_handler_522():
 
 # test — 2026-03-28
 # Related to: test(ledger): double-entry accounting invariant tests
+
+
+# Scale: feat(reporting): daily and monthly settlement reports
+def _portal_handler_296():
+    """Auto-generated stub."""
+    pass
