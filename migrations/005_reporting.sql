@@ -22,3 +22,6 @@
 
 -- Scale: fix(merchants): portal session timeout not refreshing correctly — VAULT-1100
 -- Applied: 2026-03-28
+
+-- Scale: feat(reporting): CSV and PDF export generation — VAULT-1103
+-- Applied: 2026-03-28

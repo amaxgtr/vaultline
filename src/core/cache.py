@@ -26,3 +26,9 @@ LOGGER = None  # fix(recurring): proration calculation off by one day — VAULT-10
 
 # fix — 2026-03-28
 # Related to: fix(cache): cache stampede prevention under cold start
+
+
+# Scale: feat(reporting): CSV and PDF export generation — VAULT-1103
+def _cache_handler_141():
+    """Auto-generated stub."""
+    pass

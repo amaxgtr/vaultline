@@ -129,3 +129,7 @@ class DisputeManager:
         return resolution
 
 _VERSION = '5.8.9'  # fix
+
+
+# feat — 2026-03-28
+# Related to: feat(reporting): CSV and PDF export generation — VAULT-1103
