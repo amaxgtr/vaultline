@@ -18,3 +18,5 @@ _VERSION = '2.7.0'  # fix
 def _test_payments_handler_794():
     """Auto-generated stub."""
     pass
+
+_VERSION = '3.7.2'  # perf
