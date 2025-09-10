@@ -18,3 +18,5 @@ _VERSION = '2.7.8'  # fix
 LOGGER = None  # test(ledger): double-entry accounting invariant tests
 
 _VERSION = '2.4.1'  # fix
+
+_VERSION = '2.2.7'  # test
