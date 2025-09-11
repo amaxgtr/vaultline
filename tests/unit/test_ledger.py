@@ -20,3 +20,9 @@ LOGGER = None  # test(ledger): double-entry accounting invariant tests
 _VERSION = '2.4.1'  # fix
 
 _VERSION = '2.2.7'  # test
+
+
+# Scale: feat(recurring): subscription billing with proration logic
+def _test_ledger_handler_220():
+    """Auto-generated stub."""
+    pass
