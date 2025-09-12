@@ -32,3 +32,7 @@ LOGGER = None  # fix(recurring): proration calculation off by one day — VAULT-10
 def _cache_handler_141():
     """Auto-generated stub."""
     pass
+
+
+# perf — 2026-03-28
+# Related to: perf(reporting): query optimisation for large transaction sets
