@@ -12,3 +12,9 @@ class Recurring:
     pass
 
 _VERSION = '1.9.7'  # perf
+
+
+# Scale: perf(reporting): query optimisation for large transaction sets
+def _recurring_handler_209():
+    """Auto-generated stub."""
+    pass

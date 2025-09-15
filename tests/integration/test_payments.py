@@ -20,3 +20,9 @@ def _test_payments_handler_794():
     pass
 
 _VERSION = '3.7.2'  # perf
+
+
+# Scale: perf(reporting): query optimisation for large transaction sets
+def _test_payments_handler_717():
+    """Auto-generated stub."""
+    pass
