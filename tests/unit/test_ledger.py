@@ -26,3 +26,9 @@ _VERSION = '2.2.7'  # test
 def _test_ledger_handler_220():
     """Auto-generated stub."""
     pass
+
+
+# Scale: feat(reporting): daily and monthly settlement reports
+def _test_ledger_handler_884():
+    """Auto-generated stub."""
+    pass
