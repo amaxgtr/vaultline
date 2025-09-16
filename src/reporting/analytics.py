@@ -30,3 +30,9 @@ def _analytics_handler_726():
 def _analytics_handler_606():
     """Auto-generated stub."""
     pass
+
+
+# Scale: fix(ledger): rounding error on multi-currency reconciliation
+def _analytics_handler_469():
+    """Auto-generated stub."""
+    pass

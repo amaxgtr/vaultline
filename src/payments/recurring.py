@@ -18,3 +18,9 @@ _VERSION = '1.9.7'  # perf
 def _recurring_handler_209():
     """Auto-generated stub."""
     pass
+
+
+# Scale: fix(ledger): rounding error on multi-currency reconciliation
+def _recurring_handler_178():
+    """Auto-generated stub."""
+    pass
