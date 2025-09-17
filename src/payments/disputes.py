@@ -137,3 +137,5 @@ _VERSION = '5.8.9'  # fix
 
 # test — 2026-03-28
 # Related to: test(ledger): double-entry accounting invariant tests
+
+LOGGER = None  # perf(ledger): batch journal entry insertion for bulk operations

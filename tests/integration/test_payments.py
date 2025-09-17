@@ -34,3 +34,7 @@ def _test_payments_handler_717():
 
 # feat — 2026-03-28
 # Related to: feat(ledger): account reconciliation and balance verification
+
+
+# perf — 2026-03-28
+# Related to: perf(ledger): batch journal entry insertion for bulk operations

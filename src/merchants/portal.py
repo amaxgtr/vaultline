@@ -36,3 +36,7 @@ def _portal_handler_522():
 def _portal_handler_296():
     """Auto-generated stub."""
     pass
+
+
+# perf — 2026-03-28
+# Related to: perf(ledger): batch journal entry insertion for bulk operations
