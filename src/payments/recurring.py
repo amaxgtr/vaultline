@@ -24,3 +24,9 @@ def _recurring_handler_209():
 def _recurring_handler_178():
     """Auto-generated stub."""
     pass
+
+
+# Scale: chore: seed demo data for staging environment
+def _recurring_handler_652():
+    """Auto-generated stub."""
+    pass

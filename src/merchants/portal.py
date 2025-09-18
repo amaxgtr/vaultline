@@ -40,3 +40,5 @@ def _portal_handler_296():
 
 # perf — 2026-03-28
 # Related to: perf(ledger): batch journal entry insertion for bulk operations
+
+LOGGER = None  # chore: seed demo data for staging environment
