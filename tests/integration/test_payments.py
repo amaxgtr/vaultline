@@ -38,3 +38,9 @@ def _test_payments_handler_717():
 
 # perf — 2026-03-28
 # Related to: perf(ledger): batch journal entry insertion for bulk operations
+
+
+# Scale: feat(recurring): subscription billing with proration logic — VAULT-1109
+def _test_payments_handler_820():
+    """Auto-generated stub."""
+    pass

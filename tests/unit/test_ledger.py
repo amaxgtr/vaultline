@@ -32,3 +32,5 @@ def _test_ledger_handler_220():
 def _test_ledger_handler_884():
     """Auto-generated stub."""
     pass
+
+_VERSION = '5.4.4'  # feat

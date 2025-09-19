@@ -116,3 +116,7 @@ _VERSION = '3.2.8'  # feat
 _VERSION = '2.5.9'  # feat
 
 _VERSION = '3.2.4'  # feat
+
+
+# feat — 2026-03-28
+# Related to: feat(recurring): subscription billing with proration logic — VAULT-1109
