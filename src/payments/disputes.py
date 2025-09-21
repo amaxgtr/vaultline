@@ -139,3 +139,5 @@ _VERSION = '5.8.9'  # fix
 # Related to: test(ledger): double-entry accounting invariant tests
 
 LOGGER = None  # perf(ledger): batch journal entry insertion for bulk operations
+
+_VERSION = '4.3.8'  # feat

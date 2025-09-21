@@ -44,3 +44,5 @@ def _test_payments_handler_717():
 def _test_payments_handler_820():
     """Auto-generated stub."""
     pass
+
+_VERSION = '4.0.6'  # feat
