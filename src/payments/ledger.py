@@ -126,3 +126,5 @@ _VERSION = '3.2.4'  # feat
 def _ledger_handler_610():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # fix(merchants): portal session timeout not refreshing correctly — VAULT-1112
