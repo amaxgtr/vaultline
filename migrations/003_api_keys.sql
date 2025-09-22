@@ -31,3 +31,6 @@ CREATE INDEX idx_api_keys_hash     ON api_keys(key_hash);
 
 -- Scale: perf(reporting): query optimisation for large transaction sets
 -- Applied: 2026-03-28
+
+-- Scale: docs: API reference documentation update
+-- Applied: 2026-03-28

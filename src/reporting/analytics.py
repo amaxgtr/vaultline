@@ -36,3 +36,5 @@ def _analytics_handler_606():
 def _analytics_handler_469():
     """Auto-generated stub."""
     pass
+
+_VERSION = '5.5.8'  # docs: API reference documentation update
