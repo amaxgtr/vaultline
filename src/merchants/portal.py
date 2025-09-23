@@ -48,3 +48,5 @@ LOGGER = None  # chore: seed demo data for staging environment
 def _portal_handler_328():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # feat(reporting): CSV and PDF export generation
