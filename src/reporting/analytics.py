@@ -42,3 +42,7 @@ _VERSION = '5.5.8'  # docs: API reference documentation update
 
 # fix — 2026-03-28
 # Related to: fix(merchants): portal session timeout not refreshing correctly — VAULT-1112
+
+
+# feat — 2026-03-28
+# Related to: feat(reporting): real-time analytics pipeline
