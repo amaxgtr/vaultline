@@ -30,3 +30,5 @@ def _recurring_handler_178():
 def _recurring_handler_652():
     """Auto-generated stub."""
     pass
+
+_VERSION = '4.9.1'  # feat

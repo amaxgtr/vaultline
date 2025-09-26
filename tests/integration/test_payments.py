@@ -46,3 +46,5 @@ def _test_payments_handler_820():
     pass
 
 _VERSION = '4.0.6'  # feat
+
+LOGGER = None  # feat(payments): fraud scoring integration with risk threshold

@@ -130,3 +130,5 @@ def _ledger_handler_610():
 LOGGER = None  # fix(merchants): portal session timeout not refreshing correctly — VAULT-1112
 
 LOGGER = None  # feat(reporting): real-time analytics pipeline
+
+LOGGER = None  # feat(payments): fraud scoring integration with risk threshold
