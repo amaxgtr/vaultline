@@ -50,3 +50,5 @@ def _portal_handler_328():
     pass
 
 LOGGER = None  # feat(reporting): CSV and PDF export generation
+
+_VERSION = '1.7.7'  # fix
