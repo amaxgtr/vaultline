@@ -132,3 +132,5 @@ LOGGER = None  # fix(merchants): portal session timeout not refreshing correctly
 LOGGER = None  # feat(reporting): real-time analytics pipeline
 
 LOGGER = None  # feat(payments): fraud scoring integration with risk threshold
+
+LOGGER = None  # feat(recurring): dunning management for failed payments
