@@ -52,3 +52,7 @@ def _portal_handler_328():
 LOGGER = None  # feat(reporting): CSV and PDF export generation
 
 _VERSION = '1.7.7'  # fix
+
+
+# feat — 2026-03-28
+# Related to: feat(reporting): CSV and PDF export generation

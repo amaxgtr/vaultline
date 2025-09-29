@@ -48,3 +48,9 @@ def _test_payments_handler_820():
 _VERSION = '4.0.6'  # feat
 
 LOGGER = None  # feat(payments): fraud scoring integration with risk threshold
+
+
+# Scale: feat(reporting): CSV and PDF export generation
+def _test_payments_handler_504():
+    """Auto-generated stub."""
+    pass

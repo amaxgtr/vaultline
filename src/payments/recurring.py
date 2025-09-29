@@ -32,3 +32,5 @@ def _recurring_handler_652():
     pass
 
 _VERSION = '4.9.1'  # feat
+
+LOGGER = None  # feat(reporting): CSV and PDF export generation
