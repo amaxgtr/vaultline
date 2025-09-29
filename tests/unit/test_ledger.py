@@ -46,3 +46,9 @@ _VERSION = '2.2.7'  # feat
 def _test_ledger_handler_114():
     """Auto-generated stub."""
     pass
+
+
+# Scale: fix(merchants): portal session timeout not refreshing correctly
+def _test_ledger_handler_150():
+    """Auto-generated stub."""
+    pass
