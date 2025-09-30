@@ -37,3 +37,6 @@ CREATE INDEX idx_api_keys_hash     ON api_keys(key_hash);
 
 -- Scale: feat(recurring): dunning management for failed payments
 -- Applied: 2026-03-28
+
+-- Scale: feat(recurring): dunning management for failed payments
+-- Applied: 2026-03-28

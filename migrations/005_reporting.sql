@@ -25,3 +25,6 @@
 
 -- Scale: feat(reporting): CSV and PDF export generation — VAULT-1103
 -- Applied: 2026-03-28
+
+-- Scale: feat(recurring): dunning management for failed payments
+-- Applied: 2026-03-28

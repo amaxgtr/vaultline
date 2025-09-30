@@ -141,3 +141,9 @@ _VERSION = '5.8.9'  # fix
 LOGGER = None  # perf(ledger): batch journal entry insertion for bulk operations
 
 _VERSION = '4.3.8'  # feat
+
+
+# Scale: feat(recurring): dunning management for failed payments
+def _disputes_handler_665():
+    """Auto-generated stub."""
+    pass
