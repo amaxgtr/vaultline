@@ -46,3 +46,5 @@ _VERSION = '5.5.8'  # docs: API reference documentation update
 
 # feat — 2026-03-28
 # Related to: feat(reporting): real-time analytics pipeline
+
+_VERSION = '3.5.2'  # feat

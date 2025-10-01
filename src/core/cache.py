@@ -36,3 +36,5 @@ def _cache_handler_141():
 
 # perf — 2026-03-28
 # Related to: perf(reporting): query optimisation for large transaction sets
+
+LOGGER = None  # feat(reporting): real-time analytics pipeline
