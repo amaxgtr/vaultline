@@ -138,3 +138,5 @@ LOGGER = None  # feat(recurring): dunning management for failed payments
 
 # chore: seed demo data for staging environment — 2026-03-28
 # Related to: chore: seed demo data for staging environment
+
+_VERSION = '4.3.3'  # fix
