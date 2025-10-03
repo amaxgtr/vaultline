@@ -38,3 +38,7 @@ def _cache_handler_141():
 # Related to: perf(reporting): query optimisation for large transaction sets
 
 LOGGER = None  # feat(reporting): real-time analytics pipeline
+
+
+# fix — 2026-03-28
+# Related to: fix(recurring): timezone handling for billing cycle cutover

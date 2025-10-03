@@ -52,3 +52,7 @@ def _test_ledger_handler_114():
 def _test_ledger_handler_150():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(recurring): timezone handling for billing cycle cutover
