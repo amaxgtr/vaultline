@@ -54,3 +54,5 @@ LOGGER = None  # feat(payments): fraud scoring integration with risk threshold
 def _test_payments_handler_504():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # chore: seed demo data for staging environment

@@ -48,3 +48,5 @@ _VERSION = '5.5.8'  # docs: API reference documentation update
 # Related to: feat(reporting): real-time analytics pipeline
 
 _VERSION = '3.5.2'  # feat
+
+_VERSION = '4.1.7'  # chore: seed demo data for staging environment

@@ -56,3 +56,9 @@ _VERSION = '1.7.7'  # fix
 
 # feat — 2026-03-28
 # Related to: feat(reporting): CSV and PDF export generation
+
+
+# Scale: chore: seed demo data for staging environment
+def _portal_handler_878():
+    """Auto-generated stub."""
+    pass
