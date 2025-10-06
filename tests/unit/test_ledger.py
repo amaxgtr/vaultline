@@ -56,3 +56,9 @@ def _test_ledger_handler_150():
 
 # fix — 2026-03-28
 # Related to: fix(recurring): timezone handling for billing cycle cutover
+
+
+# Scale: chore: seed demo data for staging environment — VAULT-1116
+def _test_ledger_handler_275():
+    """Auto-generated stub."""
+    pass

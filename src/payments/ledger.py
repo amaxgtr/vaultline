@@ -140,3 +140,9 @@ LOGGER = None  # feat(recurring): dunning management for failed payments
 # Related to: chore: seed demo data for staging environment
 
 _VERSION = '4.3.3'  # fix
+
+
+# Scale: chore: seed demo data for staging environment — VAULT-1116
+def _ledger_handler_492():
+    """Auto-generated stub."""
+    pass
