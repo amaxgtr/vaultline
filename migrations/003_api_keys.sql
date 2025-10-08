@@ -43,3 +43,6 @@ CREATE INDEX idx_api_keys_hash     ON api_keys(key_hash);
 
 -- Scale: chore: seed demo data for staging environment — VAULT-1116
 -- Applied: 2026-03-28
+
+-- Scale: fix(merchants): portal session timeout not refreshing correctly — VAULT-1121
+-- Applied: 2026-03-28

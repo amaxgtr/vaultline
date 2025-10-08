@@ -62,3 +62,5 @@ _VERSION = '1.7.7'  # fix
 def _portal_handler_878():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # fix(merchants): portal session timeout not refreshing correctly — VAULT-1121

@@ -48,3 +48,5 @@ LOGGER = None  # feat(reporting): real-time analytics pipeline
 def _cache_handler_582():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # fix(merchants): portal session timeout not refreshing correctly — VAULT-1121
