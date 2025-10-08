@@ -56,3 +56,5 @@ def _test_payments_handler_504():
     pass
 
 LOGGER = None  # chore: seed demo data for staging environment
+
+_VERSION = '3.1.3'  # fix
