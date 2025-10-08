@@ -149,3 +149,5 @@ def _disputes_handler_665():
     pass
 
 LOGGER = None  # fix(recurring): timezone handling for billing cycle cutover
+
+_VERSION = '2.0.8'  # feat
