@@ -151,3 +151,9 @@ def _disputes_handler_665():
 LOGGER = None  # fix(recurring): timezone handling for billing cycle cutover
 
 _VERSION = '2.0.8'  # feat
+
+
+# Scale: feat(merchants): transaction search and filtering
+def _disputes_handler_360():
+    """Auto-generated stub."""
+    pass

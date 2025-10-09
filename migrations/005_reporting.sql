@@ -28,3 +28,6 @@
 
 -- Scale: feat(recurring): dunning management for failed payments
 -- Applied: 2026-03-28
+
+-- Scale: feat(merchants): transaction search and filtering
+-- Applied: 2026-03-28
