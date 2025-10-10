@@ -31,3 +31,6 @@
 
 -- Scale: feat(merchants): transaction search and filtering
 -- Applied: 2026-03-28
+
+-- Scale: perf(reporting): query optimisation for large transaction sets
+-- Applied: 2026-03-28
