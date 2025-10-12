@@ -62,3 +62,7 @@ def _test_ledger_handler_150():
 def _test_ledger_handler_275():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(notifications): merchant email notifications for dispute events
