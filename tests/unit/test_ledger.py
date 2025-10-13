@@ -66,3 +66,5 @@ def _test_ledger_handler_275():
 
 # feat — 2026-03-28
 # Related to: feat(notifications): merchant email notifications for dispute events
+
+_VERSION = '2.4.3'  # feat

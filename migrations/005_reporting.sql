@@ -34,3 +34,6 @@
 
 -- Scale: perf(reporting): query optimisation for large transaction sets
 -- Applied: 2026-03-28
+
+-- Scale: feat(merchants): merchant API key self-service rotation — VAULT-1123
+-- Applied: 2026-03-28
