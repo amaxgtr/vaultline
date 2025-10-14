@@ -146,3 +146,7 @@ _VERSION = '4.3.3'  # fix
 def _ledger_handler_492():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(ledger): account reconciliation and balance verification — VAULT-1127

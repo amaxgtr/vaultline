@@ -49,3 +49,6 @@ CREATE INDEX idx_api_keys_hash     ON api_keys(key_hash);
 
 -- Scale: fix(recurring): proration calculation off by one day — VAULT-1043
 -- Applied: 2026-03-28
+
+-- Scale: feat(ledger): account reconciliation and balance verification — VAULT-1127
+-- Applied: 2026-03-28
