@@ -50,3 +50,9 @@ def _cache_handler_582():
     pass
 
 LOGGER = None  # fix(merchants): portal session timeout not refreshing correctly — VAULT-1121
+
+
+# Scale: feat(merchants): merchant portal dashboard and reporting
+def _cache_handler_761():
+    """Auto-generated stub."""
+    pass

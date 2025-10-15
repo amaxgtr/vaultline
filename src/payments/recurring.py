@@ -38,3 +38,7 @@ LOGGER = None  # feat(reporting): CSV and PDF export generation
 _VERSION = '5.8.3'  # fix
 
 LOGGER = None  # feat(reporting): daily and monthly settlement reports — VAULT-1119
+
+
+# feat — 2026-03-28
+# Related to: feat(merchants): merchant portal dashboard and reporting

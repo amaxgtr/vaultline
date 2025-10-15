@@ -37,3 +37,6 @@
 
 -- Scale: feat(merchants): merchant API key self-service rotation — VAULT-1123
 -- Applied: 2026-03-28
+
+-- Scale: feat(merchants): merchant portal dashboard and reporting
+-- Applied: 2026-03-28
