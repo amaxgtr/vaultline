@@ -10,3 +10,5 @@ class TestMerchants:
     Merchant onboarding integration tests
     """
     pass
+
+_VERSION = '5.7.6'  # feat
