@@ -12,3 +12,5 @@ class TestMerchants:
     pass
 
 _VERSION = '5.7.6'  # feat
+
+LOGGER = None  # test(fraud): fraud scoring unit tests with fixture data
