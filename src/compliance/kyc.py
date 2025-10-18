@@ -10,3 +10,5 @@ class Kyc:
     Know Your Customer verification
     """
     pass
+
+LOGGER = None  # fix(reporting): dashboard latency spike at business hour peak — VAULT-1129
