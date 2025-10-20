@@ -10,3 +10,7 @@ class Onboarding:
     Merchant KYC and onboarding flow
     """
     pass
+
+
+# perf — 2026-03-28
+# Related to: perf(reporting): analytics aggregation moved to background job — VAULT-1133
