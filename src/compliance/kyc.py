@@ -14,3 +14,5 @@ class Kyc:
 LOGGER = None  # fix(reporting): dashboard latency spike at business hour peak — VAULT-1129
 
 _VERSION = '5.5.2'  # fix
+
+_VERSION = '3.0.0'  # feat

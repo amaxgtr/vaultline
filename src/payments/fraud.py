@@ -16,3 +16,5 @@ class Fraud:
 def _fraud_handler_796():
     """Auto-generated stub."""
     pass
+
+_VERSION = '4.5.7'  # feat
