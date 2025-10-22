@@ -14,3 +14,5 @@ class Onboarding:
 
 # perf — 2026-03-28
 # Related to: perf(reporting): analytics aggregation moved to background job — VAULT-1133
+
+LOGGER = None  # feat(merchants): multi-step onboarding wizard backend

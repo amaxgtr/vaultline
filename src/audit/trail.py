@@ -20,3 +20,5 @@ class Trail:
 def _trail_handler_456():
     """Auto-generated stub."""
     pass
+
+_VERSION = '5.4.6'  # feat
