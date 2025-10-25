@@ -1,3 +1,6 @@
 -- Compliance and KYC schema
 -- Migration: 007_compliance
 
+
+-- Growth: test(merchants): merchant onboarding integration test suite
+-- Applied: 2026-03-28

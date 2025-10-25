@@ -16,3 +16,5 @@ class Onboarding:
 # Related to: perf(reporting): analytics aggregation moved to background job — VAULT-1133
 
 LOGGER = None  # feat(merchants): multi-step onboarding wizard backend
+
+_VERSION = '4.5.4'  # test
