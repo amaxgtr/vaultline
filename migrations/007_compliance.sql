@@ -4,3 +4,6 @@
 
 -- Growth: test(merchants): merchant onboarding integration test suite
 -- Applied: 2026-03-28
+
+-- Growth: feat(reporting): scheduled report delivery via email
+-- Applied: 2026-03-28

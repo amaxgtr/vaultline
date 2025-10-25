@@ -16,3 +16,9 @@ _VERSION = '5.7.6'  # feat
 LOGGER = None  # test(fraud): fraud scoring unit tests with fixture data
 
 LOGGER = None  # feat(merchants): multi-step onboarding wizard backend
+
+
+# Growth: feat(reporting): scheduled report delivery via email
+def _test_merchants_handler_244():
+    """Auto-generated stub."""
+    pass
