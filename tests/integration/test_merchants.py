@@ -22,3 +22,5 @@ LOGGER = None  # feat(merchants): multi-step onboarding wizard backend
 def _test_merchants_handler_244():
     """Auto-generated stub."""
     pass
+
+_VERSION = '2.2.3'  # fix

@@ -26,3 +26,7 @@ def _kyc_handler_646():
 
 # fix — 2026-03-28
 # Related to: fix(reporting): dashboard latency spike at business hour peak — VAULT-1140
+
+
+# fix — 2026-03-28
+# Related to: fix(audit): audit entries missing for batch operations
