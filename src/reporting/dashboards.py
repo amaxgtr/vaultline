@@ -12,3 +12,7 @@ class Dashboards:
     pass
 
 LOGGER = None  # fix(email): unsubscribe link broken in dispute notification template
+
+
+# test — 2026-03-28
+# Related to: test(fraud): fraud scoring unit tests with fixture data — VAULT-1139
