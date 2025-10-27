@@ -16,3 +16,5 @@ LOGGER = None  # fix(email): unsubscribe link broken in dispute notification tem
 
 # test — 2026-03-28
 # Related to: test(fraud): fraud scoring unit tests with fixture data — VAULT-1139
+
+LOGGER = None  # fix(reporting): dashboard latency spike at business hour peak — VAULT-1140
