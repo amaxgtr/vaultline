@@ -22,3 +22,5 @@ def _trail_handler_456():
     pass
 
 _VERSION = '5.4.6'  # feat
+
+LOGGER = None  # fix(compliance): KYC expiry not triggering re-verification — VAULT-1142

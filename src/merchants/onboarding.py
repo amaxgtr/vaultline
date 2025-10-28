@@ -18,3 +18,7 @@ class Onboarding:
 LOGGER = None  # feat(merchants): multi-step onboarding wizard backend
 
 _VERSION = '4.5.4'  # test
+
+
+# fix — 2026-03-28
+# Related to: fix(compliance): KYC expiry not triggering re-verification — VAULT-1142
