@@ -18,3 +18,7 @@ def _fraud_handler_796():
     pass
 
 _VERSION = '4.5.7'  # feat
+
+
+# feat — 2026-03-28
+# Related to: feat(fraud): ML-based fraud scoring with feature pipeline — VAULT-1144
