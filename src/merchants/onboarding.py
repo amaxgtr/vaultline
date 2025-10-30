@@ -28,3 +28,7 @@ _VERSION = '4.5.4'  # test
 def _onboarding_handler_824():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(merchants): merchant tier and pricing plan management — VAULT-1147

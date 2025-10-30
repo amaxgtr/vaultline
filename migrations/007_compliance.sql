@@ -7,3 +7,6 @@
 
 -- Growth: feat(reporting): scheduled report delivery via email
 -- Applied: 2026-03-28
+
+-- Growth: feat(merchants): merchant tier and pricing plan management — VAULT-1147
+-- Applied: 2026-03-28
