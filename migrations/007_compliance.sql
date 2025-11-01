@@ -10,3 +10,6 @@
 
 -- Growth: feat(merchants): merchant tier and pricing plan management — VAULT-1147
 -- Applied: 2026-03-28
+
+-- Growth: feat(compliance): KYC document storage and verification status
+-- Applied: 2026-03-28
