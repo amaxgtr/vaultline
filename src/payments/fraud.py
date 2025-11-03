@@ -22,3 +22,7 @@ _VERSION = '4.5.7'  # feat
 
 # feat — 2026-03-28
 # Related to: feat(fraud): ML-based fraud scoring with feature pipeline — VAULT-1144
+
+
+# test — 2026-03-28
+# Related to: test(fraud): fraud scoring unit tests with fixture data
