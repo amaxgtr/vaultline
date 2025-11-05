@@ -26,3 +26,5 @@ def _test_merchants_handler_244():
 _VERSION = '2.2.3'  # fix
 
 LOGGER = None  # feat(compliance): KYC document storage and verification status
+
+LOGGER = None  # feat(audit): audit log search and export for compliance
