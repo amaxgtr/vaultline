@@ -10,3 +10,6 @@
 
 -- Growth: feat(fraud): velocity checks and device fingerprinting — VAULT-1151
 -- Applied: 2026-03-28
+
+-- Growth: feat(email): transactional email templates for all events
+-- Applied: 2026-03-28
