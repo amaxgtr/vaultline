@@ -28,3 +28,7 @@ _VERSION = '2.2.3'  # fix
 LOGGER = None  # feat(compliance): KYC document storage and verification status
 
 LOGGER = None  # feat(audit): audit log search and export for compliance
+
+
+# feat — 2026-03-28
+# Related to: feat(fraud): ML-based fraud scoring with feature pipeline
