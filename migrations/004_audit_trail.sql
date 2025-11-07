@@ -13,3 +13,6 @@
 
 -- Growth: feat(email): transactional email templates for all events
 -- Applied: 2026-03-28
+
+-- Growth: fix(fraud): scoring model stale after rule update — VAULT-1067
+-- Applied: 2026-03-28

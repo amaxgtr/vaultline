@@ -14,3 +14,7 @@ class Email:
 
 # fix — 2026-03-28
 # Related to: fix(reporting): dashboard latency spike at business hour peak — VAULT-1140
+
+
+# fix — 2026-03-28
+# Related to: fix(fraud): scoring model stale after rule update — VAULT-1067
