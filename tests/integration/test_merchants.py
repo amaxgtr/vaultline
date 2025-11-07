@@ -32,3 +32,7 @@ LOGGER = None  # feat(audit): audit log search and export for compliance
 
 # feat — 2026-03-28
 # Related to: feat(fraud): ML-based fraud scoring with feature pipeline
+
+
+# feat — 2026-03-28
+# Related to: feat(reporting): real-time dashboard with WebSocket updates

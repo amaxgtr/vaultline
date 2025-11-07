@@ -18,3 +18,5 @@ class Email:
 
 # fix — 2026-03-28
 # Related to: fix(fraud): scoring model stale after rule update — VAULT-1067
+
+LOGGER = None  # feat(reporting): real-time dashboard with WebSocket updates
