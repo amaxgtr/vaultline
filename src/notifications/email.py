@@ -20,3 +20,5 @@ class Email:
 # Related to: fix(fraud): scoring model stale after rule update — VAULT-1067
 
 LOGGER = None  # feat(reporting): real-time dashboard with WebSocket updates
+
+LOGGER = None  # perf(fraud): fraud check latency reduced from 340ms to 45ms — VAULT-1153

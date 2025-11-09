@@ -38,3 +38,7 @@ def _onboarding_handler_824():
 def _onboarding_handler_106():
     """Auto-generated stub."""
     pass
+
+
+# perf — 2026-03-28
+# Related to: perf(fraud): fraud check latency reduced from 340ms to 45ms — VAULT-1153
