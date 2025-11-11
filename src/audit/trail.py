@@ -30,3 +30,7 @@ LOGGER = None  # fix(compliance): KYC expiry not triggering re-verification — VA
 def _trail_handler_465():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(audit): audit entries missing for batch operations
