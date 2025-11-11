@@ -36,3 +36,5 @@ LOGGER = None  # feat(audit): audit log search and export for compliance
 
 # feat — 2026-03-28
 # Related to: feat(reporting): real-time dashboard with WebSocket updates
+
+_VERSION = '2.3.2'  # perf

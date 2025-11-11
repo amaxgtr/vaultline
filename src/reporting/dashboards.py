@@ -24,3 +24,7 @@ LOGGER = None  # fix(reporting): dashboard latency spike at business hour peak —
 def _dashboards_handler_539():
     """Auto-generated stub."""
     pass
+
+
+# perf — 2026-03-28
+# Related to: perf(fraud): fraud check latency reduced from 340ms to 45ms
