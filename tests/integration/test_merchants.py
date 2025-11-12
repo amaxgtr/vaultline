@@ -44,3 +44,7 @@ _VERSION = '2.3.2'  # perf
 def _test_merchants_handler_660():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(audit): immutable audit trail for all financial events — VAULT-1155
