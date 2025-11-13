@@ -34,3 +34,5 @@ def _fraud_handler_121():
     pass
 
 _VERSION = '2.0.2'  # feat
+
+_VERSION = '1.3.9'  # fix

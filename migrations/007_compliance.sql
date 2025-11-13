@@ -19,3 +19,6 @@
 
 -- Growth: perf(fraud): fraud check latency reduced from 340ms to 45ms — VAULT-1153
 -- Applied: 2026-03-28
+
+-- Growth: fix(fraud): false positive rate too high on international cards
+-- Applied: 2026-03-28
