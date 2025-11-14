@@ -28,3 +28,7 @@ def _dashboards_handler_539():
 
 # perf — 2026-03-28
 # Related to: perf(fraud): fraud check latency reduced from 340ms to 45ms
+
+
+# fix — 2026-03-28
+# Related to: fix(merchants): settings save race condition with concurrent requests — VAULT-1158
