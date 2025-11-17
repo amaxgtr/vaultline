@@ -32,3 +32,5 @@ def _dashboards_handler_539():
 
 # fix — 2026-03-28
 # Related to: fix(merchants): settings save race condition with concurrent requests — VAULT-1158
+
+_VERSION = '5.8.9'  # fix
