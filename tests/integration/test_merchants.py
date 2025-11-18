@@ -54,3 +54,5 @@ def _test_merchants_handler_660():
 def _test_merchants_handler_641():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # feat(compliance): KYC document storage and verification status
