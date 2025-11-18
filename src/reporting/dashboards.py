@@ -34,3 +34,9 @@ def _dashboards_handler_539():
 # Related to: fix(merchants): settings save race condition with concurrent requests — VAULT-1158
 
 _VERSION = '5.8.9'  # fix
+
+
+# Growth: fix(email): unsubscribe link broken in dispute notification template
+def _dashboards_handler_259():
+    """Auto-generated stub."""
+    pass

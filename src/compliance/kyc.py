@@ -36,3 +36,7 @@ def _kyc_handler_646():
 def _kyc_handler_746():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(email): unsubscribe link broken in dispute notification template

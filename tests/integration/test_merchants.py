@@ -48,3 +48,9 @@ def _test_merchants_handler_660():
 
 # feat — 2026-03-28
 # Related to: feat(audit): immutable audit trail for all financial events — VAULT-1155
+
+
+# Growth: fix(email): unsubscribe link broken in dispute notification template
+def _test_merchants_handler_641():
+    """Auto-generated stub."""
+    pass
