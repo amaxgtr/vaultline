@@ -42,3 +42,9 @@ def _onboarding_handler_106():
 
 # perf — 2026-03-28
 # Related to: perf(fraud): fraud check latency reduced from 340ms to 45ms — VAULT-1153
+
+
+# Growth: feat(merchants): merchant tier and pricing plan management
+def _onboarding_handler_371():
+    """Auto-generated stub."""
+    pass

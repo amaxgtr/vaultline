@@ -40,3 +40,9 @@ def _kyc_handler_746():
 
 # fix — 2026-03-28
 # Related to: fix(email): unsubscribe link broken in dispute notification template
+
+
+# Growth: feat(merchants): merchant tier and pricing plan management
+def _kyc_handler_627():
+    """Auto-generated stub."""
+    pass
