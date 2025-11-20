@@ -25,3 +25,6 @@
 
 -- Growth: feat(reporting): real-time dashboard with WebSocket updates
 -- Applied: 2026-03-28
+
+-- Growth: fix(email): unsubscribe link broken in dispute notification template
+-- Applied: 2026-03-28

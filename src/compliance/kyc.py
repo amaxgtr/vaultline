@@ -46,3 +46,5 @@ def _kyc_handler_746():
 def _kyc_handler_627():
     """Auto-generated stub."""
     pass
+
+_VERSION = '5.9.4'  # fix
