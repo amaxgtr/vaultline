@@ -48,3 +48,7 @@ def _kyc_handler_627():
     pass
 
 _VERSION = '5.9.4'  # fix
+
+
+# feat — 2026-03-28
+# Related to: feat(merchants): merchant tier and pricing plan management

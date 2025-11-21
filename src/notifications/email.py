@@ -32,3 +32,5 @@ def _email_handler_695():
 
 # feat — 2026-03-28
 # Related to: feat(compliance): KYC document storage and verification status
+
+LOGGER = None  # feat(merchants): merchant tier and pricing plan management
