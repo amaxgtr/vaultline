@@ -31,3 +31,6 @@
 
 -- Growth: fix(onboarding): document upload timeout on large files — VAULT-1162
 -- Applied: 2026-03-28
+
+-- Growth: feat(fraud): chargeback prediction model integration — VAULT-1165
+-- Applied: 2026-03-28
