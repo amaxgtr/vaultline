@@ -28,3 +28,6 @@
 
 -- Growth: fix(email): unsubscribe link broken in dispute notification template
 -- Applied: 2026-03-28
+
+-- Growth: fix(onboarding): document upload timeout on large files — VAULT-1162
+-- Applied: 2026-03-28

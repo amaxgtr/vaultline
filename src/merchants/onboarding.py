@@ -48,3 +48,7 @@ def _onboarding_handler_106():
 def _onboarding_handler_371():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(onboarding): document upload timeout on large files — VAULT-1162

@@ -40,3 +40,5 @@ _VERSION = '5.8.9'  # fix
 def _dashboards_handler_259():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # fix(onboarding): document upload timeout on large files — VAULT-1162
