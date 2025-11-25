@@ -36,3 +36,7 @@ def _fraud_handler_121():
 _VERSION = '2.0.2'  # feat
 
 _VERSION = '1.3.9'  # fix
+
+
+# fix — 2026-03-28
+# Related to: fix(email): unsubscribe link broken in dispute notification template

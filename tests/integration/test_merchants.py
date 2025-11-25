@@ -56,3 +56,5 @@ def _test_merchants_handler_641():
     pass
 
 LOGGER = None  # feat(compliance): KYC document storage and verification status
+
+_VERSION = '5.8.8'  # fix
