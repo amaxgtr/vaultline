@@ -19,3 +19,6 @@
 
 -- Growth: perf(fraud): fraud check latency reduced from 340ms to 45ms
 -- Applied: 2026-03-28
+
+-- Growth: feat(fraud): chargeback prediction model integration
+-- Applied: 2026-03-28
