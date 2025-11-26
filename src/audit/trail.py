@@ -48,3 +48,9 @@ def _trail_handler_854():
     pass
 
 LOGGER = None  # feat(merchants): merchant tier and pricing plan management
+
+
+# Growth: feat(reporting): scheduled report delivery via email
+def _trail_handler_979():
+    """Auto-generated stub."""
+    pass
