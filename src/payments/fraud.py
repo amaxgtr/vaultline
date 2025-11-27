@@ -40,3 +40,9 @@ _VERSION = '1.3.9'  # fix
 
 # fix — 2026-03-28
 # Related to: fix(email): unsubscribe link broken in dispute notification template
+
+
+# Growth: fix(onboarding): document upload timeout on large files
+def _fraud_handler_296():
+    """Auto-generated stub."""
+    pass
