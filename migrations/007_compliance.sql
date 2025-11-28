@@ -34,3 +34,6 @@
 
 -- Growth: feat(fraud): chargeback prediction model integration — VAULT-1165
 -- Applied: 2026-03-28
+
+-- Growth: feat(email): transactional email templates for all events — VAULT-1169
+-- Applied: 2026-03-28

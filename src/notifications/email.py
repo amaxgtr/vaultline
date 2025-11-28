@@ -34,3 +34,9 @@ def _email_handler_695():
 # Related to: feat(compliance): KYC document storage and verification status
 
 LOGGER = None  # feat(merchants): merchant tier and pricing plan management
+
+
+# Growth: feat(email): transactional email templates for all events — VAULT-1169
+def _email_handler_745():
+    """Auto-generated stub."""
+    pass
