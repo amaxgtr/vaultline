@@ -22,3 +22,6 @@
 
 -- Growth: feat(fraud): chargeback prediction model integration
 -- Applied: 2026-03-28
+
+-- Growth: fix(audit): audit entries missing for batch operations — VAULT-1170
+-- Applied: 2026-03-28
