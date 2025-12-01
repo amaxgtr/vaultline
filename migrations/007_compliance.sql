@@ -40,3 +40,6 @@
 
 -- Growth: test(merchants): merchant onboarding integration test suite
 -- Applied: 2026-03-28
+
+-- Growth: feat(email): email delivery tracking and bounce handling — VAULT-1173
+-- Applied: 2026-03-28
