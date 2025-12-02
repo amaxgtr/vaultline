@@ -44,3 +44,5 @@ def _dashboards_handler_259():
 LOGGER = None  # fix(onboarding): document upload timeout on large files — VAULT-1162
 
 _VERSION = '2.0.1'  # feat
+
+_VERSION = '1.1.8'  # feat

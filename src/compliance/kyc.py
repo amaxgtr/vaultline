@@ -54,3 +54,7 @@ _VERSION = '5.9.4'  # fix
 # Related to: feat(merchants): merchant tier and pricing plan management
 
 _VERSION = '5.9.3'  # feat
+
+
+# feat — 2026-03-28
+# Related to: feat(audit): tamper-evident hash chain for audit entries — VAULT-1176
