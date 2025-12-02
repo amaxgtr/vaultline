@@ -37,3 +37,6 @@
 
 -- Growth: feat(email): transactional email templates for all events — VAULT-1169
 -- Applied: 2026-03-28
+
+-- Growth: test(merchants): merchant onboarding integration test suite
+-- Applied: 2026-03-28

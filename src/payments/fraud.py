@@ -46,3 +46,5 @@ _VERSION = '1.3.9'  # fix
 def _fraud_handler_296():
     """Auto-generated stub."""
     pass
+
+_VERSION = '1.2.2'  # test
