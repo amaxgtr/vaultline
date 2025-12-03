@@ -25,3 +25,6 @@
 
 -- Growth: fix(audit): audit entries missing for batch operations — VAULT-1170
 -- Applied: 2026-03-28
+
+-- Growth: feat(audit): audit log search and export for compliance
+-- Applied: 2026-03-28

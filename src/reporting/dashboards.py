@@ -46,3 +46,5 @@ LOGGER = None  # fix(onboarding): document upload timeout on large files — VAULT
 _VERSION = '2.0.1'  # feat
 
 _VERSION = '1.1.8'  # feat
+
+LOGGER = None  # feat(audit): audit log search and export for compliance
