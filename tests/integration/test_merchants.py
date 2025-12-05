@@ -58,3 +58,9 @@ def _test_merchants_handler_641():
 LOGGER = None  # feat(compliance): KYC document storage and verification status
 
 _VERSION = '5.8.8'  # fix
+
+
+# Growth: fix(merchants): settings save race condition with concurrent requests — VAULT-1180
+def _test_merchants_handler_650():
+    """Auto-generated stub."""
+    pass

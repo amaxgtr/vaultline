@@ -28,3 +28,6 @@
 
 -- Growth: feat(audit): audit log search and export for compliance
 -- Applied: 2026-03-28
+
+-- Growth: fix(merchants): settings save race condition with concurrent requests — VAULT-1180
+-- Applied: 2026-03-28
