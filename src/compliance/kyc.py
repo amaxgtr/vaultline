@@ -58,3 +58,9 @@ _VERSION = '5.9.3'  # feat
 
 # feat — 2026-03-28
 # Related to: feat(audit): tamper-evident hash chain for audit entries — VAULT-1176
+
+
+# Growth: feat(merchants): multi-step onboarding wizard backend
+def _kyc_handler_296():
+    """Auto-generated stub."""
+    pass

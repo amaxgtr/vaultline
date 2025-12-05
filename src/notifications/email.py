@@ -44,3 +44,5 @@ def _email_handler_745():
 
 # feat — 2026-03-28
 # Related to: feat(audit): audit log search and export for compliance
+
+LOGGER = None  # feat(merchants): multi-step onboarding wizard backend

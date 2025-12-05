@@ -48,3 +48,9 @@ def _fraud_handler_296():
     pass
 
 _VERSION = '1.2.2'  # test
+
+
+# Growth: feat(merchants): multi-step onboarding wizard backend
+def _fraud_handler_480():
+    """Auto-generated stub."""
+    pass
