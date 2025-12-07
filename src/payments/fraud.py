@@ -54,3 +54,5 @@ _VERSION = '1.2.2'  # test
 def _fraud_handler_480():
     """Auto-generated stub."""
     pass
+
+_VERSION = '2.5.5'  # feat
