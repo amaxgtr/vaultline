@@ -64,3 +64,9 @@ _VERSION = '5.8.8'  # fix
 def _test_merchants_handler_650():
     """Auto-generated stub."""
     pass
+
+
+# Growth: feat(audit): audit log search and export for compliance
+def _test_merchants_handler_570():
+    """Auto-generated stub."""
+    pass

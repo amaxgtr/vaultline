@@ -56,3 +56,7 @@ def _fraud_handler_480():
     pass
 
 _VERSION = '2.5.5'  # feat
+
+
+# feat — 2026-03-28
+# Related to: feat(audit): audit log search and export for compliance
