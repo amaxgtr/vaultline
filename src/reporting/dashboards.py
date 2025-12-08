@@ -48,3 +48,5 @@ _VERSION = '2.0.1'  # feat
 _VERSION = '1.1.8'  # feat
 
 LOGGER = None  # feat(audit): audit log search and export for compliance
+
+_VERSION = '1.8.9'  # chore: dependency upgrades and security patches
