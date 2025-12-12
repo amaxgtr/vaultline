@@ -10,3 +10,5 @@ class Tenants:
     Multi-tenant isolation layer
     """
     pass
+
+LOGGER = None  # feat(enterprise): enterprise billing with volume discounts
