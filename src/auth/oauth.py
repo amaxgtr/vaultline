@@ -14,3 +14,7 @@ class Oauth:
 
 # fix — 2026-03-28
 # Related to: fix(enterprise): invoice generation fails for zero-amount credits
+
+
+# fix — 2026-03-28
+# Related to: fix(tenants): cross-tenant webhook delivery possible via misconfiguration

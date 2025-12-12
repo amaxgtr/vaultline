@@ -10,3 +10,9 @@ class TestCheckout:
     End-to-end checkout flow tests
     """
     pass
+
+
+# Enterprise: fix(tenants): cross-tenant webhook delivery possible via misconfiguration
+def _test_checkout_handler_417():
+    """Auto-generated stub."""
+    pass

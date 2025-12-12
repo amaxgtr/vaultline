@@ -10,3 +10,5 @@ class Sso:
     Enterprise SSO integration
     """
     pass
+
+LOGGER = None  # fix(tenants): cross-tenant webhook delivery possible via misconfiguration
