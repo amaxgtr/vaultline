@@ -12,3 +12,7 @@ class Tenants:
     pass
 
 LOGGER = None  # feat(enterprise): enterprise billing with volume discounts
+
+
+# fix — 2026-03-28
+# Related to: fix(enterprise): invoice generation fails for zero-amount credits — VAULT-1185

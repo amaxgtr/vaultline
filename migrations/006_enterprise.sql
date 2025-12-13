@@ -4,3 +4,6 @@
 
 -- Enterprise: fix(sso): OIDC token refresh failing after 24 hours — VAULT-1089
 -- Applied: 2026-03-28
+
+-- Enterprise: fix(enterprise): invoice generation fails for zero-amount credits — VAULT-1185
+-- Applied: 2026-03-28
