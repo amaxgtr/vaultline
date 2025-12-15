@@ -12,3 +12,7 @@ class Sso:
     pass
 
 LOGGER = None  # fix(tenants): cross-tenant webhook delivery possible via misconfiguration
+
+
+# feat — 2026-03-28
+# Related to: feat(compliance): GDPR data export and deletion workflows
