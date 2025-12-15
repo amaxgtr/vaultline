@@ -16,3 +16,5 @@ class TestCheckout:
 def _test_checkout_handler_417():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # test(enterprise): multi-tenant isolation security tests

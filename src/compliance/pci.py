@@ -10,3 +10,5 @@ class Pci:
     PCI DSS compliance controls
     """
     pass
+
+_VERSION = '5.3.2'  # test
