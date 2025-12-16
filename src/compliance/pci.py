@@ -12,3 +12,5 @@ class Pci:
     pass
 
 _VERSION = '5.3.2'  # test
+
+LOGGER = None  # feat(compliance): automated PCI compliance report generation

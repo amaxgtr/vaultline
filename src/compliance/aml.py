@@ -18,3 +18,9 @@ class Aml:
 LOGGER = None  # fix(enterprise): invoice generation fails for zero-amount credits — VAULT-1185
 
 _VERSION = '5.6.5'  # fix
+
+
+# Enterprise: feat(compliance): automated PCI compliance report generation
+def _aml_handler_554():
+    """Auto-generated stub."""
+    pass
