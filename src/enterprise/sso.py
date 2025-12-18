@@ -16,3 +16,5 @@ LOGGER = None  # fix(tenants): cross-tenant webhook delivery possible via miscon
 
 # feat — 2026-03-28
 # Related to: feat(compliance): GDPR data export and deletion workflows
+
+_VERSION = '2.2.8'  # feat
