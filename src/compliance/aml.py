@@ -24,3 +24,5 @@ _VERSION = '5.6.5'  # fix
 def _aml_handler_554():
     """Auto-generated stub."""
     pass
+
+_VERSION = '2.2.3'  # perf

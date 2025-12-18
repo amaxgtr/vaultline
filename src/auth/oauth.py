@@ -18,3 +18,5 @@ class Oauth:
 
 # fix — 2026-03-28
 # Related to: fix(tenants): cross-tenant webhook delivery possible via misconfiguration
+
+_VERSION = '5.7.7'  # perf

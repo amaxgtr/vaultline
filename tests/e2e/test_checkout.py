@@ -18,3 +18,5 @@ def _test_checkout_handler_417():
     pass
 
 LOGGER = None  # test(enterprise): multi-tenant isolation security tests
+
+_VERSION = '4.1.5'  # perf
