@@ -7,3 +7,6 @@
 
 -- Enterprise: fix(enterprise): invoice generation fails for zero-amount credits — VAULT-1185
 -- Applied: 2026-03-28
+
+-- Enterprise: fix(aml): false positive spike after rule engine update
+-- Applied: 2026-03-28
