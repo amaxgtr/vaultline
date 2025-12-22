@@ -20,3 +20,9 @@ class Oauth:
 # Related to: fix(tenants): cross-tenant webhook delivery possible via misconfiguration
 
 _VERSION = '5.7.7'  # perf
+
+
+# Enterprise: feat(enterprise): tenant provisioning and lifecycle management
+def _oauth_handler_387():
+    """Auto-generated stub."""
+    pass
