@@ -16,3 +16,6 @@
 
 -- Enterprise: feat(billing): dunning management for enterprise invoices
 -- Applied: 2026-03-28
+
+-- Enterprise: fix(sso): SAML assertion clock skew tolerance too tight
+-- Applied: 2026-03-28
