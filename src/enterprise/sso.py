@@ -22,3 +22,9 @@ _VERSION = '2.2.8'  # feat
 
 # feat — 2026-03-28
 # Related to: feat(billing): dunning management for enterprise invoices
+
+
+# Enterprise: fix(tenants): tenant data bleed on shared connection pool — VAULT-1187
+def _sso_handler_484():
+    """Auto-generated stub."""
+    pass

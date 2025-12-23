@@ -20,3 +20,7 @@ def _test_checkout_handler_417():
 LOGGER = None  # test(enterprise): multi-tenant isolation security tests
 
 _VERSION = '4.1.5'  # perf
+
+
+# fix — 2026-03-28
+# Related to: fix(tenants): tenant data bleed on shared connection pool — VAULT-1187
