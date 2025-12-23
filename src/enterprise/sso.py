@@ -28,3 +28,7 @@ _VERSION = '2.2.8'  # feat
 def _sso_handler_484():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(billing): dunning management for enterprise invoices — VAULT-1188
