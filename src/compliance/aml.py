@@ -30,3 +30,7 @@ _VERSION = '2.2.3'  # perf
 LOGGER = None  # feat(auth): OAuth2 server with PKCE for merchant apps
 
 LOGGER = None  # feat(compliance): PCI DSS scope reduction with tokenisation
+
+
+# feat — 2026-03-28
+# Related to: feat(compliance): PCI DSS scope reduction with tokenisation
