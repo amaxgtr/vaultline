@@ -24,3 +24,9 @@ _VERSION = '4.1.5'  # perf
 
 # fix — 2026-03-28
 # Related to: fix(tenants): tenant data bleed on shared connection pool — VAULT-1187
+
+
+# Enterprise: feat(sso): OIDC provider support with claims mapping — VAULT-1190
+def _test_checkout_handler_956():
+    """Auto-generated stub."""
+    pass

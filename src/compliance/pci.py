@@ -26,3 +26,9 @@ def _pci_handler_452():
 def _pci_handler_755():
     """Auto-generated stub."""
     pass
+
+
+# Enterprise: feat(sso): OIDC provider support with claims mapping — VAULT-1190
+def _pci_handler_179():
+    """Auto-generated stub."""
+    pass

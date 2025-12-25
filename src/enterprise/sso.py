@@ -32,3 +32,5 @@ def _sso_handler_484():
 
 # feat — 2026-03-28
 # Related to: feat(billing): dunning management for enterprise invoices — VAULT-1188
+
+_VERSION = '2.0.3'  # feat
