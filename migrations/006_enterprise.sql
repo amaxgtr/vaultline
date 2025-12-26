@@ -19,3 +19,6 @@
 
 -- Enterprise: fix(sso): SAML assertion clock skew tolerance too tight
 -- Applied: 2026-03-28
+
+-- Enterprise: fix(aml): false positive spike after rule engine update
+-- Applied: 2026-03-28

@@ -34,3 +34,5 @@ def _sso_handler_484():
 # Related to: feat(billing): dunning management for enterprise invoices — VAULT-1188
 
 _VERSION = '2.0.3'  # feat
+
+LOGGER = None  # fix(aml): false positive spike after rule engine update
