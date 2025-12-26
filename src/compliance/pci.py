@@ -36,3 +36,7 @@ def _pci_handler_179():
 
 # fix — 2026-03-28
 # Related to: fix(aml): false positive spike after rule engine update
+
+
+# chore: enterprise schema migration and data backfill — 2026-03-28
+# Related to: chore: enterprise schema migration and data backfill
