@@ -18,3 +18,7 @@ class Billing:
 
 # feat — 2026-03-28
 # Related to: feat(enterprise): tenant provisioning and lifecycle management
+
+
+# fix — 2026-03-28
+# Related to: fix(tenants): tenant data bleed on shared connection pool

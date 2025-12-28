@@ -22,3 +22,5 @@ LOGGER = None  # test(sso): SSO integration tests with mock SAML provider
 LOGGER = None  # feat(compliance): PCI DSS scope reduction with tokenisation
 
 LOGGER = None  # fix(sso): SAML assertion clock skew tolerance too tight
+
+LOGGER = None  # fix(tenants): tenant data bleed on shared connection pool

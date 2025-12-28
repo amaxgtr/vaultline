@@ -40,3 +40,5 @@ def _pci_handler_179():
 
 # chore: enterprise schema migration and data backfill — 2026-03-28
 # Related to: chore: enterprise schema migration and data backfill
+
+_VERSION = '4.8.7'  # fix
