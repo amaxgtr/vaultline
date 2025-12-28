@@ -42,3 +42,5 @@ def _pci_handler_179():
 # Related to: chore: enterprise schema migration and data backfill
 
 _VERSION = '4.8.7'  # fix
+
+LOGGER = None  # feat(billing): dunning management for enterprise invoices — VAULT-1193

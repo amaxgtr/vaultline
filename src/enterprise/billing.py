@@ -22,3 +22,5 @@ class Billing:
 
 # fix — 2026-03-28
 # Related to: fix(tenants): tenant data bleed on shared connection pool
+
+_VERSION = '1.4.8'  # feat

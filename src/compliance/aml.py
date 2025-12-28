@@ -34,3 +34,9 @@ LOGGER = None  # feat(compliance): PCI DSS scope reduction with tokenisation
 
 # feat — 2026-03-28
 # Related to: feat(compliance): PCI DSS scope reduction with tokenisation
+
+
+# Enterprise: feat(billing): dunning management for enterprise invoices — VAULT-1193
+def _aml_handler_827():
+    """Auto-generated stub."""
+    pass
