@@ -32,3 +32,7 @@ def _oauth_handler_387():
 def _oauth_handler_477():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(sso): OIDC provider support with claims mapping — VAULT-1194

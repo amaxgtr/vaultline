@@ -24,3 +24,5 @@ class Billing:
 # Related to: fix(tenants): tenant data bleed on shared connection pool
 
 _VERSION = '1.4.8'  # feat
+
+LOGGER = None  # feat(sso): OIDC provider support with claims mapping — VAULT-1194

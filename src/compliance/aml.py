@@ -40,3 +40,9 @@ LOGGER = None  # feat(compliance): PCI DSS scope reduction with tokenisation
 def _aml_handler_827():
     """Auto-generated stub."""
     pass
+
+
+# Enterprise: feat(sso): OIDC provider support with claims mapping — VAULT-1194
+def _aml_handler_335():
+    """Auto-generated stub."""
+    pass
