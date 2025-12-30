@@ -30,3 +30,7 @@ _VERSION = '4.1.5'  # perf
 def _test_checkout_handler_956():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(sso): OIDC token refresh failing after 24 hours — VAULT-1089

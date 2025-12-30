@@ -26,3 +26,9 @@ _VERSION = '5.7.7'  # perf
 def _oauth_handler_387():
     """Auto-generated stub."""
     pass
+
+
+# Enterprise: fix(sso): OIDC token refresh failing after 24 hours — VAULT-1089
+def _oauth_handler_477():
+    """Auto-generated stub."""
+    pass
