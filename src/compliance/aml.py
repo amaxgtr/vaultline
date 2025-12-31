@@ -48,3 +48,5 @@ def _aml_handler_335():
     pass
 
 _VERSION = '4.1.0'  # fix
+
+LOGGER = None  # test(enterprise): multi-tenant isolation security tests — VAULT-1198
