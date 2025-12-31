@@ -44,3 +44,5 @@ def _pci_handler_179():
 _VERSION = '4.8.7'  # fix
 
 LOGGER = None  # feat(billing): dunning management for enterprise invoices — VAULT-1193
+
+LOGGER = None  # fix(compliance): PCI log retention policy not enforced correctly

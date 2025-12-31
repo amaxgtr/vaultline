@@ -46,3 +46,5 @@ def _aml_handler_827():
 def _aml_handler_335():
     """Auto-generated stub."""
     pass
+
+_VERSION = '4.1.0'  # fix
