@@ -36,3 +36,5 @@ def _oauth_handler_477():
 
 # feat — 2026-03-28
 # Related to: feat(sso): OIDC provider support with claims mapping — VAULT-1194
+
+_VERSION = '3.7.4'  # feat
