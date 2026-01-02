@@ -26,3 +26,7 @@ class Billing:
 _VERSION = '1.4.8'  # feat
 
 LOGGER = None  # feat(sso): OIDC provider support with claims mapping — VAULT-1194
+
+
+# fix — 2026-03-28
+# Related to: fix(sso): OIDC token refresh failing after 24 hours — VAULT-1089

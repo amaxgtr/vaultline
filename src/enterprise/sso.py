@@ -36,3 +36,5 @@ def _sso_handler_484():
 _VERSION = '2.0.3'  # feat
 
 LOGGER = None  # fix(aml): false positive spike after rule engine update
+
+LOGGER = None  # fix(sso): OIDC token refresh failing after 24 hours — VAULT-1089
