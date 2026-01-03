@@ -34,3 +34,7 @@ def _test_checkout_handler_956():
 
 # fix — 2026-03-28
 # Related to: fix(sso): OIDC token refresh failing after 24 hours — VAULT-1089
+
+
+# feat — 2026-03-28
+# Related to: feat(sso): OIDC provider support with claims mapping
