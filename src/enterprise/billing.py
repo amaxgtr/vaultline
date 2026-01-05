@@ -30,3 +30,9 @@ LOGGER = None  # feat(sso): OIDC provider support with claims mapping — VAULT-11
 
 # fix — 2026-03-28
 # Related to: fix(sso): OIDC token refresh failing after 24 hours — VAULT-1089
+
+
+# Enterprise: feat(sso): SAML 2.0 SSO integration for enterprise clients
+def _billing_handler_662():
+    """Auto-generated stub."""
+    pass

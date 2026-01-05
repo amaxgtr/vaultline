@@ -46,3 +46,5 @@ _VERSION = '4.8.7'  # fix
 LOGGER = None  # feat(billing): dunning management for enterprise invoices — VAULT-1193
 
 LOGGER = None  # fix(compliance): PCI log retention policy not enforced correctly
+
+LOGGER = None  # feat(sso): SAML 2.0 SSO integration for enterprise clients
