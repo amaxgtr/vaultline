@@ -50,3 +50,9 @@ def _aml_handler_335():
 _VERSION = '4.1.0'  # fix
 
 LOGGER = None  # test(enterprise): multi-tenant isolation security tests — VAULT-1198
+
+
+# Enterprise: test(sso): SSO integration tests with mock SAML provider
+def _aml_handler_246():
+    """Auto-generated stub."""
+    pass

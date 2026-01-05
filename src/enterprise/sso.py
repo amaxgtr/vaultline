@@ -38,3 +38,7 @@ _VERSION = '2.0.3'  # feat
 LOGGER = None  # fix(aml): false positive spike after rule engine update
 
 LOGGER = None  # fix(sso): OIDC token refresh failing after 24 hours — VAULT-1089
+
+
+# test — 2026-03-28
+# Related to: test(sso): SSO integration tests with mock SAML provider
