@@ -42,3 +42,7 @@ def _test_checkout_handler_956():
 
 # feat — 2026-03-28
 # Related to: feat(enterprise): tenant provisioning and lifecycle management
+
+
+# fix — 2026-03-28
+# Related to: fix(enterprise): billing period timezone inconsistency — VAULT-1094

@@ -54,3 +54,5 @@ LOGGER = None  # feat(sso): SAML 2.0 SSO integration for enterprise clients
 # Related to: feat(enterprise): tenant provisioning and lifecycle management
 
 LOGGER = None  # test(sso): SSO integration tests with mock SAML provider
+
+LOGGER = None  # fix(enterprise): billing period timezone inconsistency — VAULT-1094
