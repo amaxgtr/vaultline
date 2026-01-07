@@ -48,3 +48,7 @@ LOGGER = None  # feat(billing): dunning management for enterprise invoices — VAU
 LOGGER = None  # fix(compliance): PCI log retention policy not enforced correctly
 
 LOGGER = None  # feat(sso): SAML 2.0 SSO integration for enterprise clients
+
+
+# feat — 2026-03-28
+# Related to: feat(enterprise): tenant provisioning and lifecycle management

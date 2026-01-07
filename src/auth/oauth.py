@@ -38,3 +38,9 @@ def _oauth_handler_477():
 # Related to: feat(sso): OIDC provider support with claims mapping — VAULT-1194
 
 _VERSION = '3.7.4'  # feat
+
+
+# Enterprise: feat(enterprise): tenant provisioning and lifecycle management
+def _oauth_handler_761():
+    """Auto-generated stub."""
+    pass

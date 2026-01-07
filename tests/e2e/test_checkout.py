@@ -38,3 +38,7 @@ def _test_checkout_handler_956():
 
 # feat — 2026-03-28
 # Related to: feat(sso): OIDC provider support with claims mapping
+
+
+# feat — 2026-03-28
+# Related to: feat(enterprise): tenant provisioning and lifecycle management
