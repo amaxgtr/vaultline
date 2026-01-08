@@ -44,3 +44,5 @@ _VERSION = '3.7.4'  # feat
 def _oauth_handler_761():
     """Auto-generated stub."""
     pass
+
+_VERSION = '5.4.1'  # feat

@@ -25,3 +25,6 @@
 
 -- Enterprise: feat(sso): SAML 2.0 SSO integration for enterprise clients
 -- Applied: 2026-03-28
+
+-- Enterprise: feat(compliance): AML transaction monitoring rules engine — VAULT-1209
+-- Applied: 2026-03-28

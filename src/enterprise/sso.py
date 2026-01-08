@@ -46,3 +46,7 @@ LOGGER = None  # fix(sso): OIDC token refresh failing after 24 hours — VAULT-108
 
 # feat — 2026-03-28
 # Related to: feat(billing): dunning management for enterprise invoices — VAULT-1207
+
+
+# feat — 2026-03-28
+# Related to: feat(compliance): AML transaction monitoring rules engine — VAULT-1209
