@@ -56,3 +56,9 @@ LOGGER = None  # feat(sso): SAML 2.0 SSO integration for enterprise clients
 LOGGER = None  # test(sso): SSO integration tests with mock SAML provider
 
 LOGGER = None  # fix(enterprise): billing period timezone inconsistency — VAULT-1094
+
+
+# Enterprise: feat(sso): SAML 2.0 SSO integration for enterprise clients
+def _pci_handler_191():
+    """Auto-generated stub."""
+    pass
