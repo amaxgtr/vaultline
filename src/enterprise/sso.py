@@ -42,3 +42,7 @@ LOGGER = None  # fix(sso): OIDC token refresh failing after 24 hours — VAULT-108
 
 # test — 2026-03-28
 # Related to: test(sso): SSO integration tests with mock SAML provider
+
+
+# feat — 2026-03-28
+# Related to: feat(billing): dunning management for enterprise invoices — VAULT-1207
