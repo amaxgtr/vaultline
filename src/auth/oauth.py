@@ -46,3 +46,5 @@ def _oauth_handler_761():
     pass
 
 _VERSION = '5.4.1'  # feat
+
+_VERSION = '4.5.6'  # chore: enterprise schema migration and data backfill
