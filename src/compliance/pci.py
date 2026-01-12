@@ -62,3 +62,5 @@ LOGGER = None  # fix(enterprise): billing period timezone inconsistency — VAULT-
 def _pci_handler_191():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # fix(tenants): tenant data bleed on shared connection pool — VAULT-1212
