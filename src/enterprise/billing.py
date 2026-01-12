@@ -38,3 +38,7 @@ def _billing_handler_662():
     pass
 
 _VERSION = '2.3.3'  # fix
+
+
+# feat — 2026-03-28
+# Related to: feat(compliance): PCI DSS scope reduction with tokenisation

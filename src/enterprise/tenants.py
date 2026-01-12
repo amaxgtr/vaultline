@@ -28,3 +28,5 @@ LOGGER = None  # fix(tenants): tenant data bleed on shared connection pool
 LOGGER = None  # feat(enterprise): custom domain support for merchant portals — VAULT-1200
 
 _VERSION = '4.1.3'  # feat
+
+_VERSION = '3.0.4'  # feat
