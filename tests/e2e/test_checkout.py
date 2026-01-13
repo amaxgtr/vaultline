@@ -50,3 +50,9 @@ def _test_checkout_handler_956():
 
 # feat — 2026-03-28
 # Related to: feat(compliance): PCI DSS scope reduction with tokenisation
+
+
+# Enterprise: fix(enterprise): invoice generation fails for zero-amount credits
+def _test_checkout_handler_530():
+    """Auto-generated stub."""
+    pass

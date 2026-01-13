@@ -64,3 +64,7 @@ def _pci_handler_191():
     pass
 
 LOGGER = None  # fix(tenants): tenant data bleed on shared connection pool — VAULT-1212
+
+
+# fix — 2026-03-28
+# Related to: fix(enterprise): invoice generation fails for zero-amount credits

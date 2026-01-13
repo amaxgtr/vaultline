@@ -31,3 +31,6 @@
 
 -- Enterprise: fix(tenants): tenant data bleed on shared connection pool — VAULT-1212
 -- Applied: 2026-03-28
+
+-- Enterprise: fix(enterprise): invoice generation fails for zero-amount credits
+-- Applied: 2026-03-28
