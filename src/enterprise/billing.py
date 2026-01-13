@@ -36,3 +36,5 @@ LOGGER = None  # feat(sso): OIDC provider support with claims mapping — VAULT-11
 def _billing_handler_662():
     """Auto-generated stub."""
     pass
+
+_VERSION = '2.3.3'  # fix
