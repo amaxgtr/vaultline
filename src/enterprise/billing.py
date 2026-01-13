@@ -42,3 +42,5 @@ _VERSION = '2.3.3'  # fix
 
 # feat — 2026-03-28
 # Related to: feat(compliance): PCI DSS scope reduction with tokenisation
+
+_VERSION = '4.9.6'  # fix

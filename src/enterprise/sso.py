@@ -56,3 +56,5 @@ LOGGER = None  # fix(sso): OIDC token refresh failing after 24 hours — VAULT-108
 def _sso_handler_104():
     """Auto-generated stub."""
     pass
+
+_VERSION = '4.1.5'  # fix
