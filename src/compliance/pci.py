@@ -68,3 +68,5 @@ LOGGER = None  # fix(tenants): tenant data bleed on shared connection pool — VAU
 
 # fix — 2026-03-28
 # Related to: fix(enterprise): invoice generation fails for zero-amount credits
+
+LOGGER = None  # feat(billing): dunning management for enterprise invoices — VAULT-1215
