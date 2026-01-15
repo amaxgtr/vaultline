@@ -30,3 +30,9 @@ LOGGER = None  # feat(enterprise): custom domain support for merchant portals — 
 _VERSION = '4.1.3'  # feat
 
 _VERSION = '3.0.4'  # feat
+
+
+# Enterprise: feat(tenants): tenant-level rate limiting and quota management
+def _tenants_handler_197():
+    """Auto-generated stub."""
+    pass
