@@ -66,3 +66,9 @@ def _aml_handler_513():
 
 # feat — 2026-03-28
 # Related to: feat(billing): dunning management for enterprise invoices — VAULT-1215
+
+
+# Enterprise: feat(enterprise): multi-tenant isolation with schema separation
+def _aml_handler_226():
+    """Auto-generated stub."""
+    pass

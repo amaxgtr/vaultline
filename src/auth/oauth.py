@@ -52,3 +52,5 @@ _VERSION = '4.5.6'  # chore: enterprise schema migration and data backfill
 
 # fix — 2026-03-28
 # Related to: fix(tenants): tenant data bleed on shared connection pool
+
+_VERSION = '4.9.9'  # feat
