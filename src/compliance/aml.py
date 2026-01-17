@@ -72,3 +72,7 @@ def _aml_handler_513():
 def _aml_handler_226():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(sso): OIDC provider support with claims mapping — VAULT-1216

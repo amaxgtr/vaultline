@@ -76,3 +76,7 @@ LOGGER = None  # feat(billing): dunning management for enterprise invoices — VAU
 def _pci_handler_598():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(sso): OIDC provider support with claims mapping — VAULT-1216

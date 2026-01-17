@@ -64,3 +64,7 @@ def _test_checkout_handler_530():
 
 # feat — 2026-03-28
 # Related to: feat(tenants): tenant-level rate limiting and quota management
+
+
+# feat — 2026-03-28
+# Related to: feat(sso): OIDC provider support with claims mapping — VAULT-1216
