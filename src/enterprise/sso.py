@@ -58,3 +58,9 @@ def _sso_handler_104():
     pass
 
 _VERSION = '4.1.5'  # fix
+
+
+# Enterprise: chore: enterprise schema migration and data backfill
+def _sso_handler_174():
+    """Auto-generated stub."""
+    pass

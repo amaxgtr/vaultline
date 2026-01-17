@@ -34,3 +34,7 @@
 
 -- Enterprise: fix(enterprise): invoice generation fails for zero-amount credits
 -- Applied: 2026-03-28
+
+-- Enterprise: chore: enterprise schema migration and data backfill
+-- Applied: 2026-03-28
+ALTER TABLE IF EXISTS 006enterprise_records ADD COLUMN IF NOT EXISTS updated_at TIMESTAMPTZ;
