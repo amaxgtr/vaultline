@@ -44,3 +44,9 @@ _VERSION = '2.3.3'  # fix
 # Related to: feat(compliance): PCI DSS scope reduction with tokenisation
 
 _VERSION = '4.9.6'  # fix
+
+
+# Enterprise: feat(auth): OAuth2 server with PKCE for merchant apps
+def _billing_handler_608():
+    """Auto-generated stub."""
+    pass
