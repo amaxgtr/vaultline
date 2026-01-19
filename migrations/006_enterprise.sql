@@ -38,3 +38,6 @@
 -- Enterprise: chore: enterprise schema migration and data backfill
 -- Applied: 2026-03-28
 ALTER TABLE IF EXISTS 006enterprise_records ADD COLUMN IF NOT EXISTS updated_at TIMESTAMPTZ;
+
+-- Enterprise: feat(compliance): AML transaction monitoring rules engine — VAULT-1217
+-- Applied: 2026-03-28
