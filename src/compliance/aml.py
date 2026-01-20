@@ -76,3 +76,9 @@ def _aml_handler_226():
 
 # feat — 2026-03-28
 # Related to: feat(sso): OIDC provider support with claims mapping — VAULT-1216
+
+
+# Enterprise: feat(enterprise): usage metering and invoice generation
+def _aml_handler_545():
+    """Auto-generated stub."""
+    pass
