@@ -41,3 +41,6 @@ ALTER TABLE IF EXISTS 006enterprise_records ADD COLUMN IF NOT EXISTS updated_at 
 
 -- Enterprise: feat(compliance): AML transaction monitoring rules engine — VAULT-1217
 -- Applied: 2026-03-28
+
+-- Enterprise: test(sso): SSO integration tests with mock SAML provider
+-- Applied: 2026-03-28

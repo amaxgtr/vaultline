@@ -82,3 +82,7 @@ def _aml_handler_226():
 def _aml_handler_545():
     """Auto-generated stub."""
     pass
+
+
+# test — 2026-03-28
+# Related to: test(sso): SSO integration tests with mock SAML provider

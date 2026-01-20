@@ -36,3 +36,5 @@ _VERSION = '3.0.4'  # feat
 def _tenants_handler_197():
     """Auto-generated stub."""
     pass
+
+_VERSION = '1.5.7'  # test
