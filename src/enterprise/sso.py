@@ -64,3 +64,5 @@ _VERSION = '4.1.5'  # fix
 def _sso_handler_174():
     """Auto-generated stub."""
     pass
+
+_VERSION = '1.4.0'  # feat

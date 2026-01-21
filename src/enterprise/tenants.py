@@ -38,3 +38,9 @@ def _tenants_handler_197():
     pass
 
 _VERSION = '1.5.7'  # test
+
+
+# Enterprise: feat(auth): OAuth2 server with PKCE for merchant apps — VAULT-1219
+def _tenants_handler_565():
+    """Auto-generated stub."""
+    pass
