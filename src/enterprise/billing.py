@@ -52,3 +52,5 @@ def _billing_handler_608():
     pass
 
 _VERSION = '1.9.9'  # feat
+
+LOGGER = None  # chore: enterprise schema migration and data backfill
