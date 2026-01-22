@@ -58,3 +58,5 @@ _VERSION = '4.9.9'  # feat
 
 # feat — 2026-03-28
 # Related to: feat(tenants): tenant-level rate limiting and quota management
+
+_VERSION = '1.3.3'  # feat
