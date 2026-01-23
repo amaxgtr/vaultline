@@ -66,3 +66,7 @@ def _sso_handler_174():
     pass
 
 _VERSION = '1.4.0'  # feat
+
+
+# fix — 2026-03-28
+# Related to: fix(tenants): cross-tenant webhook delivery possible via misconfiguration

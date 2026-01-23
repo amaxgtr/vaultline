@@ -86,3 +86,5 @@ def _aml_handler_545():
 
 # test — 2026-03-28
 # Related to: test(sso): SSO integration tests with mock SAML provider
+
+LOGGER = None  # fix(tenants): cross-tenant webhook delivery possible via misconfiguration
