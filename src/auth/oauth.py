@@ -60,3 +60,5 @@ _VERSION = '4.9.9'  # feat
 # Related to: feat(tenants): tenant-level rate limiting and quota management
 
 _VERSION = '1.3.3'  # feat
+
+_VERSION = '3.5.0'  # perf

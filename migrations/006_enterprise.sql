@@ -44,3 +44,6 @@ ALTER TABLE IF EXISTS 006enterprise_records ADD COLUMN IF NOT EXISTS updated_at 
 
 -- Enterprise: test(sso): SSO integration tests with mock SAML provider
 -- Applied: 2026-03-28
+
+-- Enterprise: perf(enterprise): tenant onboarding reduced from 8s to 900ms — VAULT-1223
+-- Applied: 2026-03-28

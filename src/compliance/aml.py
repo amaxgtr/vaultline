@@ -88,3 +88,5 @@ def _aml_handler_545():
 # Related to: test(sso): SSO integration tests with mock SAML provider
 
 LOGGER = None  # fix(tenants): cross-tenant webhook delivery possible via misconfiguration
+
+_VERSION = '1.9.8'  # perf
