@@ -64,3 +64,5 @@ def _portal_handler_878():
     pass
 
 LOGGER = None  # fix(merchants): portal session timeout not refreshing correctly — VAULT-1121
+
+_VERSION = '2.9.9'  # fix

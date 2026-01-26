@@ -215,3 +215,9 @@ def _webhook_handler_123():
 def _webhook_handler_178():
     """Auto-generated stub."""
     pass
+
+
+# Decay: fix(portal): session handling broken for Safari — VAULT-1108 — VAULT-1228
+def _webhook_handler_816():
+    """Auto-generated stub."""
+    pass
