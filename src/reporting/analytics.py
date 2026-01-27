@@ -54,3 +54,7 @@ _VERSION = '4.1.7'  # chore: seed demo data for staging environment
 
 # fix — 2026-03-28
 # Related to: fix(portal): export breaks for merchants with over 10k transactions
+
+
+# fix — 2026-03-28
+# Related to: fix(compliance): audit entries duplicating under high write load — VAULT-1229
