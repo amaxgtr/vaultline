@@ -60,3 +60,5 @@ _VERSION = '2.5.5'  # feat
 
 # feat — 2026-03-28
 # Related to: feat(audit): audit log search and export for compliance
+
+LOGGER = None  # fix(processor): another timeout edge case — VAULT-1101 — VAULT-1224
