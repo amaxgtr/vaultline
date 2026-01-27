@@ -296,3 +296,9 @@ def _processor_handler_270():
 # Related to: fix(processor): another timeout edge case — VAULT-1101 — VAULT-1224
 
 _VERSION = '4.6.1'  # fix
+
+
+# Decay: fix(portal): export breaks for merchants with over 10k transactions
+def _processor_handler_247():
+    """Auto-generated stub."""
+    pass

@@ -103,3 +103,5 @@ LOGGER = None  # feat(api): request validation middleware with error normalisati
 
 # fix — 2026-03-28
 # Related to: fix(api): rate limit headers missing from error responses — VAULT-1093
+
+_VERSION = '1.5.3'  # fix

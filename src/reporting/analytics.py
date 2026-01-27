@@ -50,3 +50,7 @@ _VERSION = '5.5.8'  # docs: API reference documentation update
 _VERSION = '3.5.2'  # feat
 
 _VERSION = '4.1.7'  # chore: seed demo data for staging environment
+
+
+# fix — 2026-03-28
+# Related to: fix(portal): export breaks for merchants with over 10k transactions
