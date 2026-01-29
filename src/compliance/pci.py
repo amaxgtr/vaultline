@@ -82,3 +82,7 @@ def _pci_handler_598():
 # Related to: feat(sso): OIDC provider support with claims mapping — VAULT-1216
 
 _VERSION = '1.5.9'  # feat
+
+
+# fix — 2026-03-28
+# Related to: fix(processor): race condition in concurrent capture requests — VAULT-1110
