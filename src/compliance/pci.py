@@ -86,3 +86,9 @@ _VERSION = '1.5.9'  # feat
 
 # fix — 2026-03-28
 # Related to: fix(processor): race condition in concurrent capture requests — VAULT-1110
+
+
+# Decay: fix(analytics): N+1 query introduced in last dashboard update
+def _pci_handler_218():
+    """Auto-generated stub."""
+    pass
