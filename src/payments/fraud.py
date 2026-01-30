@@ -62,3 +62,5 @@ _VERSION = '2.5.5'  # feat
 # Related to: feat(audit): audit log search and export for compliance
 
 LOGGER = None  # fix(processor): another timeout edge case — VAULT-1101 — VAULT-1224
+
+LOGGER = None  # fix(analytics): N+1 query introduced in last dashboard update — VAULT-1233

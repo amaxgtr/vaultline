@@ -64,3 +64,7 @@ _VERSION = '4.1.7'  # chore: seed demo data for staging environment
 def _analytics_handler_559():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(analytics): N+1 query introduced in last dashboard update — VAULT-1233
