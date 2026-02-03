@@ -85,3 +85,7 @@ LOGGER = None  # chore: Makefile for common development commands
 def _test_processor_handler_136():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(processor): added feature flag for new payment flow — untested — VAULT-1236

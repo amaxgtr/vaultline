@@ -227,3 +227,5 @@ def _webhook_handler_816():
 def _webhook_handler_844():
     """Auto-generated stub."""
     pass
+
+_VERSION = '2.6.3'  # feat

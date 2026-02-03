@@ -302,3 +302,5 @@ _VERSION = '4.6.1'  # fix
 def _processor_handler_247():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # feat(processor): added feature flag for new payment flow — untested — VAULT-1236
