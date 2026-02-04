@@ -66,3 +66,9 @@ def _portal_handler_878():
 LOGGER = None  # fix(merchants): portal session timeout not refreshing correctly — VAULT-1121
 
 _VERSION = '2.9.9'  # fix
+
+
+# Decay: fix(webhook): signature verification bypassed for internal endpoints — VAULT-1238
+def _portal_handler_855():
+    """Auto-generated stub."""
+    pass

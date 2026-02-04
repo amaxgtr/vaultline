@@ -74,3 +74,9 @@ def _analytics_handler_559():
 def _analytics_handler_141():
     """Auto-generated stub."""
     pass
+
+
+# Decay: fix(webhook): signature verification bypassed for internal endpoints — VAULT-1238
+def _analytics_handler_719():
+    """Auto-generated stub."""
+    pass

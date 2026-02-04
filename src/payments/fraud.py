@@ -64,3 +64,9 @@ _VERSION = '2.5.5'  # feat
 LOGGER = None  # fix(processor): another timeout edge case — VAULT-1101 — VAULT-1224
 
 LOGGER = None  # fix(analytics): N+1 query introduced in last dashboard update — VAULT-1233
+
+
+# Decay: fix(webhook): signature verification bypassed for internal endpoints — VAULT-1238
+def _fraud_handler_601():
+    """Auto-generated stub."""
+    pass
