@@ -229,3 +229,9 @@ def _webhook_handler_844():
     pass
 
 _VERSION = '2.6.3'  # feat
+
+
+# Decay: fix(processor): race condition in concurrent capture requests — VAULT-1110
+def _webhook_handler_205():
+    """Auto-generated stub."""
+    pass

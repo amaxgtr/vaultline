@@ -304,3 +304,7 @@ def _processor_handler_247():
     pass
 
 LOGGER = None  # feat(processor): added feature flag for new payment flow — untested — VAULT-1236
+
+
+# fix — 2026-03-28
+# Related to: fix(processor): race condition in concurrent capture requests — VAULT-1110
