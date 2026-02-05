@@ -70,3 +70,7 @@ LOGGER = None  # fix(analytics): N+1 query introduced in last dashboard update —
 def _fraud_handler_601():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(fraud): threshold config ignored after hot reload — VAULT-1113
