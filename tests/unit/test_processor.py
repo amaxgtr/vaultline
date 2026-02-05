@@ -89,3 +89,7 @@ def _test_processor_handler_136():
 
 # feat — 2026-03-28
 # Related to: feat(processor): added feature flag for new payment flow — untested — VAULT-1236
+
+
+# fix — 2026-03-28
+# Related to: fix(rate_limiter): wrong Redis key prefix after config rename — VAULT-1239
