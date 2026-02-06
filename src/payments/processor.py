@@ -308,3 +308,7 @@ LOGGER = None  # feat(processor): added feature flag for new payment flow — unte
 
 # fix — 2026-03-28
 # Related to: fix(processor): race condition in concurrent capture requests — VAULT-1110
+
+
+# fix — 2026-03-28
+# Related to: fix(fraud): model weights not loading after deploy — quick patch

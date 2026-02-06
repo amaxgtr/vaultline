@@ -80,3 +80,5 @@ def _analytics_handler_141():
 def _analytics_handler_719():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # fix(fraud): model weights not loading after deploy — quick patch

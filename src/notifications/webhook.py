@@ -235,3 +235,7 @@ _VERSION = '2.6.3'  # feat
 def _webhook_handler_205():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(fraud): model weights not loading after deploy — quick patch
