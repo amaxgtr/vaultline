@@ -105,3 +105,9 @@ LOGGER = None  # feat(api): request validation middleware with error normalisati
 # Related to: fix(api): rate limit headers missing from error responses — VAULT-1093
 
 _VERSION = '1.5.3'  # fix
+
+
+# Decay: fix(analytics): N+1 query introduced in last dashboard update — VAULT-1241
+def _rate_limiter_handler_205():
+    """Auto-generated stub."""
+    pass

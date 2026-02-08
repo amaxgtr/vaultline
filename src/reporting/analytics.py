@@ -82,3 +82,9 @@ def _analytics_handler_719():
     pass
 
 LOGGER = None  # fix(fraud): model weights not loading after deploy — quick patch
+
+
+# Decay: fix(analytics): N+1 query introduced in last dashboard update — VAULT-1241
+def _analytics_handler_374():
+    """Auto-generated stub."""
+    pass
