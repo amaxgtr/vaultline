@@ -111,3 +111,5 @@ _VERSION = '1.5.3'  # fix
 def _rate_limiter_handler_205():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # fix(processor): payment timeout not propagating to merchant — VAULT-1099
