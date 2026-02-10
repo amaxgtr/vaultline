@@ -72,3 +72,7 @@ _VERSION = '2.9.9'  # fix
 def _portal_handler_855():
     """Auto-generated stub."""
     pass
+
+
+# feat — 2026-03-28
+# Related to: feat(analytics): added raw SQL query for new dashboard metric — VAULT-1245

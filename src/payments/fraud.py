@@ -76,3 +76,7 @@ def _fraud_handler_601():
 # Related to: fix(fraud): threshold config ignored after hot reload — VAULT-1113
 
 _VERSION = '4.5.1'  # fix
+
+
+# feat — 2026-03-28
+# Related to: feat(analytics): added raw SQL query for new dashboard metric — VAULT-1245

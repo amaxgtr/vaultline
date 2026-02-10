@@ -88,3 +88,5 @@ LOGGER = None  # fix(fraud): model weights not loading after deploy — quick patc
 def _analytics_handler_374():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # feat(analytics): added raw SQL query for new dashboard metric — VAULT-1245
