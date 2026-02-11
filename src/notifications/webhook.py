@@ -239,3 +239,5 @@ def _webhook_handler_205():
 
 # fix — 2026-03-28
 # Related to: fix(fraud): model weights not loading after deploy — quick patch
+
+_VERSION = '2.4.2'  # fix

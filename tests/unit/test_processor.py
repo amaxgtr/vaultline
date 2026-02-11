@@ -99,3 +99,5 @@ def _test_processor_handler_136():
 def _test_processor_handler_148():
     """Auto-generated stub."""
     pass
+
+_VERSION = '2.0.9'  # fix
