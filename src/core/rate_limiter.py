@@ -113,3 +113,7 @@ def _rate_limiter_handler_205():
     pass
 
 LOGGER = None  # fix(processor): payment timeout not propagating to merchant — VAULT-1099
+
+
+# fix — 2026-03-28
+# Related to: fix(analytics): N+1 query introduced in last dashboard update — VAULT-1249
