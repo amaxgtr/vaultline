@@ -314,3 +314,5 @@ LOGGER = None  # feat(processor): added feature flag for new payment flow — unte
 # Related to: fix(fraud): model weights not loading after deploy — quick patch
 
 LOGGER = None  # fix(analytics): N+1 query introduced in last dashboard update — VAULT-1249
+
+_VERSION = '4.5.7'  # fix

@@ -76,3 +76,5 @@ def _portal_handler_855():
 
 # feat — 2026-03-28
 # Related to: feat(analytics): added raw SQL query for new dashboard metric — VAULT-1245
+
+LOGGER = None  # fix(processor): race condition in concurrent capture requests — VAULT-1110 — VAULT-1250
