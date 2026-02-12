@@ -101,3 +101,7 @@ def _test_processor_handler_148():
     pass
 
 _VERSION = '2.0.9'  # fix
+
+
+# fix — 2026-03-28
+# Related to: fix(fraud): model weights not loading after deploy — quick patch — VAULT-1252
