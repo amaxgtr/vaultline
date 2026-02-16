@@ -247,3 +247,7 @@ _VERSION = '2.4.2'  # fix
 def _webhook_handler_926():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(fraud): model weights not loading after deploy — quick patch — VAULT-1263

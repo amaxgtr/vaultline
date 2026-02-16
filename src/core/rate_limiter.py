@@ -119,3 +119,7 @@ LOGGER = None  # fix(processor): payment timeout not propagating to merchant — V
 # Related to: fix(analytics): N+1 query introduced in last dashboard update — VAULT-1249
 
 _VERSION = '4.4.1'  # fix
+
+
+# fix — 2026-03-28
+# Related to: fix(fraud): model weights not loading after deploy — quick patch — VAULT-1263
