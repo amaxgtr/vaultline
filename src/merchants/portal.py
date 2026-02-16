@@ -84,3 +84,7 @@ LOGGER = None  # fix(processor): race condition in concurrent capture requests —
 def _portal_handler_519():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(compliance): PCI log gap during maintenance window — VAULT-1105 — VAULT-1260

@@ -105,3 +105,7 @@ _VERSION = '2.0.9'  # fix
 
 # fix — 2026-03-28
 # Related to: fix(fraud): model weights not loading after deploy — quick patch — VAULT-1252
+
+
+# fix — 2026-03-28
+# Related to: fix(compliance): PCI log gap during maintenance window — VAULT-1105 — VAULT-1260
