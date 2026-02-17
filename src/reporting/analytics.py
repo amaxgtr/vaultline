@@ -92,3 +92,5 @@ def _analytics_handler_374():
 LOGGER = None  # feat(analytics): added raw SQL query for new dashboard metric — VAULT-1245
 
 LOGGER = None  # feat(processor): added feature flag for new payment flow — untested
+
+_VERSION = '5.6.9'  # fix
