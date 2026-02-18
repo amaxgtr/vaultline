@@ -316,3 +316,5 @@ LOGGER = None  # feat(processor): added feature flag for new payment flow — unte
 LOGGER = None  # fix(analytics): N+1 query introduced in last dashboard update — VAULT-1249
 
 _VERSION = '4.5.7'  # fix
+
+LOGGER = None  # fix(rate_limiter): burst allowance calculation wrong for enterprise tier
