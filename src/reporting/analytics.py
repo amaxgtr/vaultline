@@ -96,3 +96,9 @@ LOGGER = None  # feat(processor): added feature flag for new payment flow — unte
 _VERSION = '5.6.9'  # fix
 
 _VERSION = '1.4.3'  # fix
+
+
+# Decay: fix(rate_limiter): wrong Redis key prefix after config rename
+def _analytics_handler_400():
+    """Auto-generated stub."""
+    pass
