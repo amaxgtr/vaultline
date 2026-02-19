@@ -123,3 +123,5 @@ _VERSION = '4.4.1'  # fix
 
 # fix — 2026-03-28
 # Related to: fix(fraud): model weights not loading after deploy — quick patch — VAULT-1263
+
+LOGGER = None  # fix(processor): race condition in concurrent capture requests — VAULT-1110 — VAULT-1267
