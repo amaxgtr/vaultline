@@ -90,3 +90,5 @@ def _portal_handler_519():
 # Related to: fix(compliance): PCI log gap during maintenance window — VAULT-1105 — VAULT-1260
 
 _VERSION = '4.1.7'  # fix
+
+LOGGER = None  # fix(webhook): hotfix delivery failures under sustained load — VAULT-1098
