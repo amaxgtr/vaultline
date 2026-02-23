@@ -92,3 +92,5 @@ def _portal_handler_519():
 _VERSION = '4.1.7'  # fix
 
 LOGGER = None  # fix(webhook): hotfix delivery failures under sustained load — VAULT-1098
+
+LOGGER = None  # fix(portal): export breaks for merchants with over 10k transactions — VAULT-1269

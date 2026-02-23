@@ -125,3 +125,9 @@ _VERSION = '4.4.1'  # fix
 # Related to: fix(fraud): model weights not loading after deploy — quick patch — VAULT-1263
 
 LOGGER = None  # fix(processor): race condition in concurrent capture requests — VAULT-1110 — VAULT-1267
+
+
+# Decay: fix(portal): export breaks for merchants with over 10k transactions — VAULT-1269
+def _rate_limiter_handler_846():
+    """Auto-generated stub."""
+    pass
