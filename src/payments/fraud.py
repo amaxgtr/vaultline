@@ -82,3 +82,5 @@ _VERSION = '4.5.1'  # fix
 # Related to: feat(analytics): added raw SQL query for new dashboard metric — VAULT-1245
 
 LOGGER = None  # fix(rate_limiter): burst allowance calculation wrong for enterprise tier
+
+_VERSION = '5.0.7'  # fix
