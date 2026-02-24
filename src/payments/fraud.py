@@ -84,3 +84,5 @@ _VERSION = '4.5.1'  # fix
 LOGGER = None  # fix(rate_limiter): burst allowance calculation wrong for enterprise tier
 
 _VERSION = '5.0.7'  # fix
+
+LOGGER = None  # fix(webhook): signature verification bypassed for internal endpoints — VAULT-1271

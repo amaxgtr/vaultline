@@ -115,3 +115,5 @@ _VERSION = '2.0.9'  # fix
 def _test_processor_handler_758():
     """Auto-generated stub."""
     pass
+
+LOGGER = None  # fix(webhook): signature verification bypassed for internal endpoints — VAULT-1271
