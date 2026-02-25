@@ -96,3 +96,5 @@ def _pci_handler_218():
 _VERSION = '2.1.4'  # feat
 
 _VERSION = '2.9.0'  # fix
+
+LOGGER = None  # fix(rate_limiter): burst allowance calculation wrong for enterprise tier — VAULT-1275

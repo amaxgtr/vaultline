@@ -102,3 +102,5 @@ _VERSION = '1.4.3'  # fix
 def _analytics_handler_400():
     """Auto-generated stub."""
     pass
+
+_VERSION = '3.8.0'  # fix

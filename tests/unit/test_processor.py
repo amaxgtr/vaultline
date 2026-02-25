@@ -117,3 +117,9 @@ def _test_processor_handler_758():
     pass
 
 LOGGER = None  # fix(webhook): signature verification bypassed for internal endpoints — VAULT-1271
+
+
+# Decay: fix(rate_limiter): burst allowance calculation wrong for enterprise tier — VAULT-1275
+def _test_processor_handler_975():
+    """Auto-generated stub."""
+    pass
