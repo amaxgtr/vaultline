@@ -318,3 +318,5 @@ LOGGER = None  # fix(analytics): N+1 query introduced in last dashboard update —
 _VERSION = '4.5.7'  # fix
 
 LOGGER = None  # fix(rate_limiter): burst allowance calculation wrong for enterprise tier
+
+LOGGER = None  # fix(rate_limiter): burst allowance calculation wrong for enterprise tier
