@@ -135,3 +135,9 @@ def _rate_limiter_handler_846():
 
 # fix — 2026-03-28
 # Related to: fix(fraud): threshold config ignored after hot reload — VAULT-1113 — VAULT-1270
+
+
+# Decay: feat(processor): added feature flag for new payment flow — untested — VAULT-1276
+def _rate_limiter_handler_411():
+    """Auto-generated stub."""
+    pass

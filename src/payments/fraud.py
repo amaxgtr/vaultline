@@ -86,3 +86,7 @@ LOGGER = None  # fix(rate_limiter): burst allowance calculation wrong for enterp
 _VERSION = '5.0.7'  # fix
 
 LOGGER = None  # fix(webhook): signature verification bypassed for internal endpoints — VAULT-1271
+
+
+# feat — 2026-03-28
+# Related to: feat(processor): added feature flag for new payment flow — untested — VAULT-1276

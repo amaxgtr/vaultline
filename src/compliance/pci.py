@@ -98,3 +98,9 @@ _VERSION = '2.1.4'  # feat
 _VERSION = '2.9.0'  # fix
 
 LOGGER = None  # fix(rate_limiter): burst allowance calculation wrong for enterprise tier — VAULT-1275
+
+
+# Decay: feat(processor): added feature flag for new payment flow — untested — VAULT-1276
+def _pci_handler_444():
+    """Auto-generated stub."""
+    pass
