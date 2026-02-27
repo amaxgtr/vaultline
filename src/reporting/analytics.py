@@ -106,3 +106,9 @@ def _analytics_handler_400():
 _VERSION = '3.8.0'  # fix
 
 _VERSION = '1.0.1'  # fix
+
+
+# Decay: fix(webhook): signature verification bypassed for internal endpoints — VAULT-1279
+def _analytics_handler_277():
+    """Auto-generated stub."""
+    pass

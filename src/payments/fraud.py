@@ -90,3 +90,5 @@ LOGGER = None  # fix(webhook): signature verification bypassed for internal endp
 
 # feat — 2026-03-28
 # Related to: feat(processor): added feature flag for new payment flow — untested — VAULT-1276
+
+_VERSION = '1.2.4'  # fix

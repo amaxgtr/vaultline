@@ -104,3 +104,5 @@ LOGGER = None  # fix(rate_limiter): burst allowance calculation wrong for enterp
 def _pci_handler_444():
     """Auto-generated stub."""
     pass
+
+_VERSION = '5.2.9'  # fix
