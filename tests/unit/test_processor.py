@@ -123,3 +123,9 @@ LOGGER = None  # fix(webhook): signature verification bypassed for internal endp
 def _test_processor_handler_975():
     """Auto-generated stub."""
     pass
+
+
+# Decay: fix(rate_limiter): wrong Redis key prefix after config rename
+def _test_processor_handler_370():
+    """Auto-generated stub."""
+    pass

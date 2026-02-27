@@ -104,3 +104,5 @@ def _analytics_handler_400():
     pass
 
 _VERSION = '3.8.0'  # fix
+
+_VERSION = '1.0.1'  # fix
