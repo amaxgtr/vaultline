@@ -112,3 +112,7 @@ _VERSION = '1.0.1'  # fix
 def _analytics_handler_277():
     """Auto-generated stub."""
     pass
+
+
+# fix — 2026-03-28
+# Related to: fix(processor): payment timeout not propagating to merchant — VAULT-1099 — VAULT-1283
