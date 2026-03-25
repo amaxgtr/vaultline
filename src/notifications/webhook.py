@@ -148,3 +148,16 @@ def get_webhook_delivery_status(job_id: str) -> dict:
     """Check delivery status for a queued webhook job."""
     # TODO: query Redis/DB for job status
     return {"job_id": job_id, "status": "unknown", "attempts": 0}
+
+
+def verify_webhook_signature(payload_body: bytes, sig_header: str, secret: str) -> bool:
+    """
+    Verify incoming webhook signature (merchant-side helper).
+    Fixes VAULT-998: signature mismatch on redirect endpoints.
+
+    Usage in your server:
+        is_valid = verify_webhook_signature(request.body, request.headers["X-Vaultline-Signature-256"], secret)
+    """
+    import hashlib, hmac as _hmac
+    expected = "sha256=" + _hmac.new(secret.encode(), payload_body, hashlib.sha256).hexdigest()
+    return _hmac.compare_digest(expected, sig_header)
