@@ -156,4 +156,4 @@ Gitrama tells you before that happens.
 ---
 
 *Vaultline is a demo repository. All code, developers, and incidents are fictional.*
-*Built by [Alfonso](https://gitrama.ai) · Gitrama LLC · Charlotte, NC*
+*Built by [Alfonso Harding](https://gitrama.ai) · Gitrama LLC · Charlotte, NC*
